@@ -1,0 +1,12 @@
+# omp.matrix - the OpenMP build of llama.cpp: default waiting (threads spin, then sleep) vs passive
+# waiting (OMP_WAIT_POLICY=passive: threads sleep at once), each under EEVDF and under DT (1 ms).
+# The last two lines repeat cells of the main sweep (noomp build) in the same session, so the two
+# builds are compared without day-to-day drift; eevdf t6 cells give the per-phase best for N=2.
+# Run with 5 reps through ompnight.sh (it checks the probe on the OpenMP build first).
+# label           | scheduler          | slice   | variant | cells   (slice = EEVDF base_slice_ns; blank = default 2.8 ms)
+eevdf_omp         | eevdf              |         | none    | omp:8:0:c omp:8:1:c omp:8:2:c omp:8:4:c omp:8:8:c omp:8:2:v omp:8:4:v
+eevdf_omp_pas     | eevdf              |         | passive | omp:8:0:c omp:8:1:c omp:8:2:c omp:8:4:c omp:8:8:c omp:8:2:v omp:8:4:v
+sx_DT_s1_omp      | sx -m DT -s 1000   |         | none    | omp:8:0:c omp:8:1:c omp:8:2:c omp:8:4:c omp:8:8:c omp:8:2:v omp:8:4:v
+sx_DT_s1_omp_pas  | sx -m DT -s 1000   |         | passive | omp:8:0:c omp:8:1:c omp:8:2:c omp:8:4:c omp:8:8:c omp:8:2:v omp:8:4:v
+eevdf             | eevdf              |         | none    | noomp:8:0:c noomp:8:2:c noomp:6:2:c noomp:8:2:v noomp:6:2:v
+sx_DT_s1          | sx -m DT -s 1000   |         | none    | noomp:8:0:c noomp:8:2:c noomp:8:2:v

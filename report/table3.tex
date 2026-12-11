@@ -1,0 +1,15 @@
+\begin{table}[t]\centering\footnotesize\setlength{\tabcolsep}{3.0pt}
+\begin{tabular}{l r rrr rrr}
+\hline
+ & Idle & \multicolumn{3}{c}{Prefill, hogs} & \multicolumn{3}{c}{Decode, hogs}\\
+Waiting, scheduler & decode & 2 & 4 & 8 & 2 & 4 & 8\\
+\hline
+EEVDF, spin (default) & 7.65 & 30.5 & 25.7 & 23.8 & 0.45 & 0.44 & 0.44\\
+EEVDF, passive & 5.41 & 53.0 & 37.9 & 29.4 & 5.67 & 5.95 & 0.75\\
+EEVDF, 10k spins$^\dagger$ & 7.32 & 50.5 & 36.3 & 29.1 & 3.21 & 3.35 & 1.41\\
+DT, spin & 7.45 & 51.9 & 43.7 & 33.3 & 2.79 & 2.13 & 1.91\\
+DT, passive & 5.19 & 55.4 & 47.5 & 37.8 & 5.35 & 6.12 & 5.27\\
+DT, 10k spins$^\dagger$ & 7.28 & 54.5 & 47.3 & 36.2 & 3.80 & 3.68 & 3.27\\
+\hline\end{tabular}
+\caption{OpenMP build, 8 threads, tok/s. Spin: libgomp's default; passive: OMP\_WAIT\_POLICY=passive; 10k spins: GOMP\_SPINCOUNT=10000, then sleep. Mean of 5 runs; $^\dagger$: later session.}
+\label{tab:omp}\end{table}

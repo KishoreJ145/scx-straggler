@@ -1,0 +1,15 @@
+# b2.matrix - batch 2 baselines (main model, 5 reps):
+#  (a) spin-then-block on the OpenMP build: GOMP_SPINCOUNT 1k / 10k / 100k under EEVDF, plus DT with 10k;
+#      default waiting (spins about 300k, then sleeps) and passive (0) repeated as in-session anchors
+#  (b) EEVDF with a 0.3 ms base slice (the shortest EEVDF setting), anchors at 2.8 ms and 0.75 ms
+# label            | scheduler          | slice   | variant   | cells   (slice = EEVDF base_slice_ns; blank = default 2.8 ms)
+eevdf_omp          | eevdf              |         | none      | omp:8:0:c omp:8:2:c omp:8:2:v
+eevdf_omp_pas      | eevdf              |         | passive   | omp:8:0:c omp:8:2:c omp:8:2:v
+eevdf_omp_sp1k     | eevdf              |         | spin1000  | omp:8:0:c omp:8:2:c omp:8:4:c omp:8:8:c omp:8:2:v
+eevdf_omp_sp10k    | eevdf              |         | spin10000 | omp:8:0:c omp:8:2:c omp:8:4:c omp:8:8:c omp:8:2:v
+eevdf_omp_sp100k   | eevdf              |         | spin100000 | omp:8:0:c omp:8:2:c omp:8:4:c omp:8:8:c omp:8:2:v
+sx_DT_s1_omp       | sx -m DT -s 1000   |         | none      | omp:8:0:c omp:8:2:c omp:8:2:v
+sx_DT_s1_omp_sp10k | sx -m DT -s 1000   |         | spin10000 | omp:8:0:c omp:8:2:c omp:8:4:c omp:8:8:c omp:8:2:v
+eevdf_s03          | eevdf              | 300000  | none      | noomp:8:0:c noomp:8:2:c noomp:8:4:c noomp:8:8:c noomp:8:2:v
+eevdf_s075         | eevdf              | 750000  | none      | noomp:8:2:c
+eevdf              | eevdf              |         | none      | noomp:8:0:c noomp:8:2:c

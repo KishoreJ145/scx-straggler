@@ -1,0 +1,5 @@
+# dref.matrix - decode (and prefill) reference: EEVDF with thread counts below 8, at every background
+# level, so decode under load can be judged against what simply using fewer threads achieves (decode is
+# memory-bound: 4 threads decode as fast as 8). Plus t8 anchors for drift against the main sweep. 5 reps.
+# label       | scheduler          | slice   | variant | cells   (slice = EEVDF base_slice_ns; blank = default 2.8 ms)
+eevdf         | eevdf              |         | none    | noomp:2:0:c noomp:2:1:c noomp:2:2:c noomp:2:4:c noomp:2:8:c noomp:4:0:c noomp:4:1:c noomp:4:2:c noomp:4:4:c noomp:4:8:c noomp:6:0:c noomp:6:1:c noomp:6:2:c noomp:6:4:c noomp:6:8:c noomp:8:0:c noomp:8:2:c

@@ -1,0 +1,8 @@
+# mech2.setups - mechanism subset for batch 2 (mech.sh with MECH_SETUPS_FILE; format label|scheduler|slice|hogs|build|env)
+# anchors from the first mechanism run, EEVDF at 0.75 ms and 0.3 ms (tick floor or precise slices?), spin-then-block at 10k
+eevdf_n2|eevdf||2||
+sx_DT_s1_n2|sx -m DT -s 1000||2||
+eevdf_s075_n2|eevdf|750000|2||
+eevdf_s03_n2|eevdf|300000|2||
+omp_sp10k_idle|eevdf||0|omp|GOMP_SPINCOUNT=10000
+omp_sp10k_n2|eevdf||2|omp|GOMP_SPINCOUNT=10000

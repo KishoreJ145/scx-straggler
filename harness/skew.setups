@@ -1,0 +1,5 @@
+# skew.setups - mechanism subset for the skew_tick test (same setups with and without skew_tick=1)
+eevdf_n2|eevdf||2||
+sx_none_s1_n2|sx -m none -s 1000||2||
+sx_DT_s1_n2|sx -m DT -s 1000||2||
+sx_DT_s1_idle|sx -m DT -s 1000||0||

@@ -1,0 +1,6 @@
+# skew.matrix - throughput cells for the skew_tick test; skewtest.sh runs it as skewoff or skewon (5 reps)
+# label       | scheduler          | slice   | variant | cells
+eevdf         | eevdf              |         | none    | noomp:8:0:c noomp:8:2:c
+eevdf_s1      | eevdf              | 1000000 | none    | noomp:8:2:c
+sx_none_s1    | sx -m none -s 1000 |         | none    | noomp:8:2:c
+sx_DT_s1      | sx -m DT -s 1000   |         | none    | noomp:8:0:c noomp:8:2:c noomp:8:4:c noomp:8:8:c noomp:8:2:v

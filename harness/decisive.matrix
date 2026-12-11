@@ -1,0 +1,13 @@
+# decisive.matrix - Phase 1: G3, short slices, the policy, and the three main sched_ext baselines.
+# label     | scheduler            | eevdf base_slice_ns | variant | cells (build:threads:hogs:mode)
+eevdf       | eevdf                |         | none | noomp:8:0:c noomp:8:2:c noomp:6:2:c noomp:4:4:c noomp:8:2:v noomp:6:2:v
+eevdf_s1    | eevdf                | 1000000 | none | noomp:8:0:c noomp:8:2:c noomp:8:2:v
+eevdf_s075  | eevdf                | 750000  | none | noomp:8:0:c noomp:8:2:c
+sx_none_s3  | sx -m none -s 3000   |         | none | noomp:8:0:c noomp:8:2:c noomp:4:4:c
+sx_DT_s3    | sx -m DT -s 3000     |         | none | noomp:8:0:c noomp:8:2:c noomp:4:4:c noomp:8:2:v
+sx_DTK_s3   | sx -m DTK -s 3000    |         | none | noomp:8:0:c noomp:8:2:c noomp:4:4:c noomp:8:2:v
+sx_none_s1  | sx -m none -s 1000   |         | none | noomp:8:0:c noomp:8:2:c
+sx_DTK_s1   | sx -m DTK -s 1000    |         | none | noomp:8:0:c noomp:8:2:c noomp:8:2:v
+bpfland     | scx scx_bpfland      |         | none | noomp:8:0:c noomp:8:2:c
+lavd        | scx scx_lavd         |         | none | noomp:8:0:c noomp:8:2:c
+cosmos      | scx scx_cosmos       |         | none | noomp:8:0:c noomp:8:2:c

@@ -1,0 +1,18 @@
+\begin{table}[t]\centering\footnotesize\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{l rrrrr}
+\hline
+ & Wait/ & Barrier & Waits & \multicolumn{2}{c}{Decode tok/s}\\
+Setup (2 hogs) & switch & wait & $\geq$1\,ms & meas. & model\\
+\hline
+EEVDF, 2.8\,ms & 2.84\,ms & 2723\,\textmu s & 82\% & 0.44 & 0.44\\
+EEVDF, 1\,ms & 1.04\,ms & 975\,\textmu s & 56\% & 1.15 & 1.11\\
+EEVDF, 0.75\,ms$^\dagger$ & 0.80\,ms & 836\,\textmu s & 32\% & 1.30 & 1.27\\
+EEVDF, 0.3\,ms$^\dagger$ & 0.36\,ms & 698\,\textmu s & 26\% & 1.51 & 1.47\\
+scx\_cosmos & 0.14\,ms & 842\,\textmu s & 37\% & 1.30 & 1.26\\
+No policy, 1\,ms & 0.31\,ms & 652\,\textmu s & 27\% & 1.59 & 1.55\\
+DT, 1\,ms & 0.13\,ms & 276\,\textmu s & 5\% & 3.04 & 2.88\\
+DT, skew\_tick off$^\ddagger$ & 0.13\,ms & 274\,\textmu s & 5\% & 3.02 & 2.89\\
+DT, skew\_tick on$^\ddagger$ & 0.15\,ms & 175\,\textmu s & 1\% & 4.03 & 3.74\\
+\hline\end{tabular}
+\caption{Mechanism runs, decode with 8 threads. Wait/switch: median time a llama-bench thread waited for a CPU (perf sched). Barrier wait: mean time per ggml\_barrier() call, and the share of calls over 1\,ms (bpftrace). Model: $1/(C + 790\,w)$ with $C = 129.1$\,ms. Mean of 5 runs; $^\dagger$, $^\ddagger$: later sessions.}
+\label{tab:mech}\end{table}

@@ -1,0 +1,103 @@
+[
+ {
+  "name": "infer",
+  "comment": "tasks under workload.slice with nice value < 0",
+  "template": null,
+  "matches": [
+   [
+    {
+     "PcommPrefix": "llama-bench"
+    }
+   ],
+   [
+    {
+     "PcommPrefix": "test-barrier"
+    }
+   ]
+  ],
+  "kind": {
+   "Open": {
+    "min_exec_us": 100,
+    "yield_ignore": 0.25,
+    "slice_us": 3000,
+    "fifo": false,
+    "preempt": true,
+    "preempt_first": false,
+    "exclusive": false,
+    "skip_remote_node": false,
+    "prev_over_idle_core": true,
+    "weight": 100,
+    "disallow_open_after_us": null,
+    "disallow_preempt_after_us": null,
+    "xllc_mig_min_us": 0.0,
+    "growth_algo": "Sticky",
+    "util_peak_half_life_ms": 0,
+    "perf": 1024,
+    "idle_resume_us": null,
+    "nodes": [],
+    "llcs": [],
+    "placement": "Standard",
+    "member_expire_ms": 0,
+    "xnuma_threshold": [
+     0.6,
+     0.7
+    ],
+    "xnuma_threshold_delta": [
+     0.2,
+     0.3
+    ]
+   }
+  }
+ },
+ {
+  "name": "normal",
+  "comment": "the rest",
+  "template": null,
+  "matches": [
+   []
+  ],
+  "kind": {
+   "Grouped": {
+    "util_range": [
+     0.5,
+     0.6
+    ],
+    "util_includes_open_cputime": true,
+    "cpus_range": null,
+    "cpus_range_frac": null,
+    "membw_gb": null,
+    "protected": false,
+    "idle_confined": false,
+    "min_exec_us": 200,
+    "yield_ignore": 0.0,
+    "slice_us": 20000,
+    "fifo": false,
+    "preempt": false,
+    "preempt_first": false,
+    "exclusive": false,
+    "skip_remote_node": false,
+    "prev_over_idle_core": false,
+    "weight": 100,
+    "disallow_open_after_us": null,
+    "disallow_preempt_after_us": null,
+    "xllc_mig_min_us": 100.0,
+    "growth_algo": "Linear",
+    "util_peak_half_life_ms": 0,
+    "perf": 1024,
+    "idle_resume_us": null,
+    "nodes": [],
+    "llcs": [],
+    "placement": "Standard",
+    "member_expire_ms": 0,
+    "xnuma_threshold": [
+     0.6,
+     0.7
+    ],
+    "xnuma_threshold_delta": [
+     0.2,
+     0.3
+    ]
+   }
+  }
+ }
+]
