@@ -1,0 +1,54 @@
+runs: 85 rows, 85 usable, 0 not usable
+
+T1 all results (tok/s; bg = background CPU share of its fair share, constant cells only)
+config           cell             test     n     mean      sd   median      min      max     bg  boosts/yields/kicks/lagdenied per run
+sx_DT_s1         noomp:8:0:c      pp128    5    72.57    0.41    72.76    71.94    72.93      -  76/115/0/4
+sx_DT_s1         noomp:8:0:c      tg16     5     7.24    0.04     7.25     7.18     7.31      -  76/115/0/4
+sx_DT_s1         noomp:8:2:c      pp128    5    52.10    0.45    52.13    51.59    52.69   1.03  20674/23648/0/0
+sx_DT_s1         noomp:8:2:c      tg16     5     2.80    0.02     2.80     2.77     2.81   1.03  20674/23648/0/0
+sx_DT_s1         noomp:8:2:v      pp128    5    63.38    0.15    63.39    63.22    63.58      -  28365/27713/0/52
+sx_DT_s1         noomp:8:4:c      pp128    5    43.46    0.63    43.58    42.39    44.01   1.07  35712/31735/0/20
+sx_DT_s1         noomp:8:4:c      tg16     5     2.13    0.03     2.14     2.09     2.16   1.07  35712/31735/0/20
+sx_DT_s1         noomp:8:8:c      pp128    5    33.10    0.12    33.12    32.95    33.25   1.05  41263/32661/0/0
+sx_DT_s1         noomp:8:8:c      tg16     5     1.92    0.03     1.93     1.89     1.95   1.05  41263/32661/0/0
+eevdf            noomp:8:0:c      pp128    5    72.82    0.38    72.78    72.23    73.17      -  
+eevdf            noomp:8:0:c      tg16     5     7.47    0.03     7.48     7.42     7.49      -  
+eevdf            noomp:8:2:c      pp128    5    30.34    0.24    30.26    30.07    30.66   1.10  
+eevdf            noomp:8:2:c      tg16     5     0.48    0.08     0.44     0.44     0.62   1.10  
+sx_none_s1       noomp:8:2:c      pp128    5    45.85    0.61    45.91    44.85    46.44   1.01  0/0/0/0
+sx_none_s1       noomp:8:2:c      tg16     5     1.50    0.03     1.49     1.46     1.55   1.01  0/0/0/0
+eevdf_s1         noomp:8:2:c      pp128    5    41.16    0.30    41.07    40.88    41.52   1.09  
+eevdf_s1         noomp:8:2:c      tg16     5     1.19    0.14     1.09     1.09     1.37   1.09  
+
+T2 load sweep, noomp build: 8 threads + N constant hogs (mean +- 95% CI, and % of the fair-share cap EEVDF noomp idle x 8/(8+N))
+  pp128   (EEVDF noomp idle t8 = 72.82)
+  config                         N=0                 N=2                 N=4                 N=8
+  sx_DT_s1        72.57+-0.51 (100%)  52.10+-0.56 ( 89%)  43.46+-0.78 ( 90%)  33.10+-0.15 ( 91%)
+  eevdf           72.82+-0.47 (100%)  30.34+-0.30 ( 52%)                   .                   .
+  sx_none_s1                       .  45.85+-0.75 ( 79%)                   .                   .
+  eevdf_s1                         .  41.16+-0.38 ( 71%)                   .                   .
+  tg16   (EEVDF noomp idle t8 = 7.47)
+  config                         N=0                 N=2                 N=4                 N=8
+  sx_DT_s1         7.24+-0.05 ( 97%)   2.80+-0.02 ( 47%)   2.13+-0.03 ( 43%)   1.92+-0.03 ( 51%)
+  eevdf            7.47+-0.03 (100%)   0.48+-0.10 (  8%)                   .                   .
+  sx_none_s1                       .   1.50+-0.04 ( 25%)                   .                   .
+  eevdf_s1                         .   1.19+-0.17 ( 20%)                   .                   .
+  background share (1.00 = the hogs got exactly their fair share; from the pp128+tg16 run)
+  config                         N=2                 N=4                 N=8
+  sx_DT_s1                      1.03                1.07                1.05
+  eevdf                         1.10                   .                   .
+  sx_none_s1                    1.01                   .                   .
+  eevdf_s1                      1.09                   .                   .
+
+T3 idle cost: t8 alone against EEVDF (mean, and median in case one run was disturbed)
+  sx_DT_s1         pp128  mean   72.57 ( -0.3%)   median   72.76 ( -0.0%)   n=5
+  eevdf            pp128  mean   72.82 ( +0.0%)   median   72.78 ( +0.0%)   n=5
+  sx_DT_s1         tg16   mean    7.24 ( -3.0%)   median    7.25 ( -3.1%)   n=5
+  eevdf            tg16   mean    7.47 ( +0.0%)   median    7.48 ( +0.0%)   n=5
+
+T4 dynamic load: N hogs 5 s on / 5 s off (throughput = 128 tokens / mean batch time)
+  N=2
+    (no per-phase best: needs eevdf rows for noomp:8:0:c, a noomp:T:2:c and a noomp:T:2:v)
+    sx_DT_s1       t8    62.09 +- 0.24
+
+T5 no oversubscription: 4 threads + 4 constant hogs, against EEVDF

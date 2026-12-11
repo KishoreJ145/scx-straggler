@@ -1,0 +1,9 @@
+# m2.matrix - second model (Llama-3.2-3B-Instruct Q4_K_M: another family and size), headline cells only.
+# Run with MODEL=~/models/Llama-3.2-3B-Instruct-Q4_K_M.gguf VREPS=60 (through improve.sh), 5 reps.
+# eevdf t6/t4 cells give the fits-on-the-CPUs reference and, with the v cells, the per-phase best for G3.
+# label       | scheduler          | slice   | variant | cells   (slice = EEVDF base_slice_ns; blank = default 2.8 ms)
+eevdf         | eevdf              |         | none    | noomp:8:0:c noomp:8:2:c noomp:8:4:c noomp:8:8:c noomp:6:2:c noomp:4:4:c noomp:8:2:v noomp:6:2:v
+eevdf_s075    | eevdf              | 750000  | none    | noomp:8:0:c noomp:8:2:c noomp:8:4:c noomp:8:8:c noomp:8:2:v
+cosmos        | scx scx_cosmos     |         | none    | noomp:8:0:c noomp:8:2:c noomp:8:4:c noomp:8:8:c noomp:8:2:v
+sx_none_s1    | sx -m none -s 1000 |         | none    | noomp:8:0:c noomp:8:2:c noomp:8:4:c noomp:8:8:c noomp:8:2:v
+sx_DT_s1      | sx -m DT -s 1000   |         | none    | noomp:8:0:c noomp:8:2:c noomp:8:4:c noomp:8:8:c noomp:8:2:v noomp:4:4:c

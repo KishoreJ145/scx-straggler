@@ -1,0 +1,239 @@
+run_matrix.sh  Sat Nov 28 19:45:25 UTC 2026  matrix /home/optimumpride/week4/dref.matrix  reps 5  configs 1  model Qwen2.5-7B-Instruct-Q4_K_M.gguf  vreps 40  -> /home/optimumpride/runs/dref-20261128-1945
+timers paused: sysstat-collect.timer sysstat-summary.timer sysstat-rotate.timer motd-news.timer upki-fetch.timer dpkg-db-backup.timer systemd-tmpfiles-clean.timer e2scrub_all.timer xfs_scrub_all.timer fstrim.timer
+record: /home/optimumpride/records/record-20261128-1945.txt
+warm-up done
+runs to do: 85
+pp/tg = pp128=69.327 tg16=7.3404
+      ^ 19:46:06 [1/85] r1_eevdf_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=57.375 tg16=7.7047  bg_share=1.002
+      ^ 19:46:34 [2/85] r1_eevdf_noomp_t6_n1_c rc=0 sched=ok
+pp/tg = pp128=12.065 tg16=3.4287  bg_share=1.052
+      ^ 19:47:21 [3/85] r1_eevdf_noomp_t2_n8_c rc=0 sched=ok
+pp/tg = pp128=40.552 tg16=7.9091
+      ^ 19:47:47 [4/85] r1_eevdf_noomp_t4_n0_c rc=0 sched=ok
+pp/tg = pp128=23.665 tg16=0.8999  bg_share=1.086
+      ^ 19:48:38 [5/85] r1_eevdf_noomp_t6_n8_c rc=0 sched=ok
+pp/tg = pp128=39.282 tg16=7.8555  bg_share=1.002
+      ^ 19:49:08 [6/85] r1_eevdf_noomp_t4_n4_c rc=0 sched=ok
+pp/tg = pp128=30.642 tg16=0.4435  bg_share=1.107
+      ^ 19:50:15 [7/85] r1_eevdf_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=40.245 tg16=7.9118  bg_share=1.002
+      ^ 19:50:44 [8/85] r1_eevdf_noomp_t4_n2_c rc=0 sched=ok
+pp/tg = pp128=56.022 tg16=7.2020  bg_share=1.002
+      ^ 19:51:11 [9/85] r1_eevdf_noomp_t6_n2_c rc=0 sched=ok
+pp/tg = pp128=20.772 tg16=6.4565  bg_share=1.001
+      ^ 19:51:47 [10/85] r1_eevdf_noomp_t2_n2_c rc=0 sched=ok
+pp/tg = pp128=58.310 tg16=7.6827
+      ^ 19:52:11 [11/85] r1_eevdf_noomp_t6_n0_c rc=0 sched=ok
+pp/tg = pp128=21.533 tg16=6.3319
+      ^ 19:52:43 [12/85] r1_eevdf_noomp_t2_n0_c rc=0 sched=ok
+pp/tg = pp128=25.794 tg16=0.4441  bg_share=1.109
+      ^ 19:53:51 [13/85] r1_eevdf_noomp_t6_n4_c rc=0 sched=ok
+pp/tg = pp128=20.324 tg16=6.3347  bg_share=1.001
+      ^ 19:54:27 [14/85] r1_eevdf_noomp_t2_n4_c rc=0 sched=ok
+pp/tg = pp128=21.335 tg16=6.4218  bg_share=1.001
+      ^ 19:55:02 [15/85] r1_eevdf_noomp_t2_n1_c rc=0 sched=ok
+pp/tg = pp128=16.037 tg16=0.4420  bg_share=1.133
+      ^ 19:56:18 [16/85] r1_eevdf_noomp_t4_n8_c rc=0 sched=ok
+pp/tg = pp128=40.278 tg16=7.8939  bg_share=1.001
+      ^ 19:56:47 [17/85] r1_eevdf_noomp_t4_n1_c rc=0 sched=ok
+pp/tg = pp128=35.455 tg16=0.4420  bg_share=1.086
+      ^ 19:57:54 [18/85] r2_eevdf_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=56.940 tg16=7.7061  bg_share=1.001
+      ^ 19:58:21 [19/85] r2_eevdf_noomp_t6_n1_c rc=0 sched=ok
+pp/tg = pp128=12.605 tg16=3.4294  bg_share=1.046
+      ^ 19:59:08 [20/85] r2_eevdf_noomp_t2_n8_c rc=0 sched=ok
+pp/tg = pp128=40.538 tg16=7.8998
+      ^ 19:59:33 [21/85] r2_eevdf_noomp_t4_n0_c rc=0 sched=ok
+pp/tg = pp128=73.155 tg16=7.5069
+      ^ 19:59:57 [22/85] r2_eevdf_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=38.982 tg16=7.8285  bg_share=1.002
+      ^ 20:00:26 [23/85] r2_eevdf_noomp_t4_n4_c rc=0 sched=ok
+pp/tg = pp128=21.733 tg16=6.4070
+      ^ 20:00:58 [24/85] r2_eevdf_noomp_t2_n0_c rc=0 sched=ok
+pp/tg = pp128=40.317 tg16=7.9308  bg_share=1.002
+      ^ 20:01:27 [25/85] r2_eevdf_noomp_t4_n2_c rc=0 sched=ok
+pp/tg = pp128=25.772 tg16=0.4449  bg_share=1.107
+      ^ 20:02:35 [26/85] r2_eevdf_noomp_t6_n4_c rc=0 sched=ok
+pp/tg = pp128=21.222 tg16=0.9461  bg_share=1.083
+      ^ 20:03:28 [27/85] r2_eevdf_noomp_t6_n8_c rc=0 sched=ok
+pp/tg = pp128=58.196 tg16=7.7406
+      ^ 20:03:52 [28/85] r2_eevdf_noomp_t6_n0_c rc=0 sched=ok
+pp/tg = pp128=20.989 tg16=6.5729  bg_share=1.001
+      ^ 20:04:27 [29/85] r2_eevdf_noomp_t2_n2_c rc=0 sched=ok
+pp/tg = pp128=20.421 tg16=6.3525  bg_share=1.001
+      ^ 20:05:03 [30/85] r2_eevdf_noomp_t2_n4_c rc=0 sched=ok
+pp/tg = pp128=56.673 tg16=7.6774  bg_share=1.003
+      ^ 20:05:30 [31/85] r2_eevdf_noomp_t6_n2_c rc=0 sched=ok
+pp/tg = pp128=40.873 tg16=7.9188  bg_share=1.001
+      ^ 20:05:59 [32/85] r2_eevdf_noomp_t4_n1_c rc=0 sched=ok
+pp/tg = pp128=21.304 tg16=6.3695  bg_share=1.001
+      ^ 20:06:34 [33/85] r2_eevdf_noomp_t2_n1_c rc=0 sched=ok
+pp/tg = pp128=22.020 tg16=1.8691  bg_share=1.086
+      ^ 20:07:17 [34/85] r2_eevdf_noomp_t4_n8_c rc=0 sched=ok
+pp/tg = pp128=21.285 tg16=6.3127
+      ^ 20:07:50 [35/85] r3_eevdf_noomp_t2_n0_c rc=0 sched=ok
+pp/tg = pp128=57.300 tg16=7.6587  bg_share=1.002
+      ^ 20:08:17 [36/85] r3_eevdf_noomp_t6_n1_c rc=0 sched=ok
+pp/tg = pp128=40.882 tg16=7.9210
+      ^ 20:08:43 [37/85] r3_eevdf_noomp_t4_n0_c rc=0 sched=ok
+pp/tg = pp128=40.832 tg16=7.9009  bg_share=1.001
+      ^ 20:09:11 [38/85] r3_eevdf_noomp_t4_n1_c rc=0 sched=ok
+pp/tg = pp128=30.232 tg16=0.4439  bg_share=1.112
+      ^ 20:10:19 [39/85] r3_eevdf_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=38.853 tg16=7.8097  bg_share=1.002
+      ^ 20:10:48 [40/85] r3_eevdf_noomp_t4_n4_c rc=0 sched=ok
+pp/tg = pp128=8.9720 tg16=0.4385  bg_share=1.095
+      ^ 20:12:16 [41/85] r3_eevdf_noomp_t2_n8_c rc=0 sched=ok
+pp/tg = pp128=40.039 tg16=7.9343  bg_share=1.001
+      ^ 20:12:45 [42/85] r3_eevdf_noomp_t4_n2_c rc=0 sched=ok
+pp/tg = pp128=21.090 tg16=0.5962  bg_share=1.052
+      ^ 20:13:48 [43/85] r3_eevdf_noomp_t6_n8_c rc=0 sched=ok
+pp/tg = pp128=21.042 tg16=6.3624  bg_share=1.001
+      ^ 20:14:23 [44/85] r3_eevdf_noomp_t2_n2_c rc=0 sched=ok
+pp/tg = pp128=58.004 tg16=7.7364
+      ^ 20:14:47 [45/85] r3_eevdf_noomp_t6_n0_c rc=0 sched=ok
+pp/tg = pp128=73.187 tg16=7.5085
+      ^ 20:15:10 [46/85] r3_eevdf_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=25.895 tg16=1.4523  bg_share=1.084
+      ^ 20:15:54 [47/85] r3_eevdf_noomp_t6_n4_c rc=0 sched=ok
+pp/tg = pp128=56.782 tg16=7.6320  bg_share=1.002
+      ^ 20:16:21 [48/85] r3_eevdf_noomp_t6_n2_c rc=0 sched=ok
+pp/tg = pp128=16.704 tg16=1.9554  bg_share=1.120
+      ^ 20:17:07 [49/85] r3_eevdf_noomp_t4_n8_c rc=0 sched=ok
+pp/tg = pp128=20.415 tg16=6.3706  bg_share=1.001
+      ^ 20:17:43 [50/85] r3_eevdf_noomp_t2_n4_c rc=0 sched=ok
+pp/tg = pp128=20.965 tg16=6.4921  bg_share=1.001
+      ^ 20:18:18 [51/85] r3_eevdf_noomp_t2_n1_c rc=0 sched=ok
+pp/tg = pp128=21.372 tg16=6.3947  bg_share=1.000
+      ^ 20:18:53 [52/85] r4_eevdf_noomp_t2_n1_c rc=0 sched=ok
+pp/tg = pp128=57.003 tg16=7.5793  bg_share=1.001
+      ^ 20:19:20 [53/85] r4_eevdf_noomp_t6_n1_c rc=0 sched=ok
+pp/tg = pp128=40.734 tg16=7.8758
+      ^ 20:19:46 [54/85] r4_eevdf_noomp_t4_n0_c rc=0 sched=ok
+pp/tg = pp128=40.837 tg16=7.8788  bg_share=1.001
+      ^ 20:20:15 [55/85] r4_eevdf_noomp_t4_n1_c rc=0 sched=ok
+pp/tg = pp128=12.563 tg16=3.3747  bg_share=1.048
+      ^ 20:21:02 [56/85] r4_eevdf_noomp_t2_n8_c rc=0 sched=ok
+pp/tg = pp128=16.296 tg16=0.4428  bg_share=1.084
+      ^ 20:22:17 [57/85] r4_eevdf_noomp_t4_n8_c rc=0 sched=ok
+pp/tg = pp128=30.121 tg16=0.4438  bg_share=1.096
+      ^ 20:23:25 [58/85] r4_eevdf_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=39.698 tg16=7.7673  bg_share=1.002
+      ^ 20:23:54 [59/85] r4_eevdf_noomp_t4_n2_c rc=0 sched=ok
+pp/tg = pp128=67.264 tg16=7.4905
+      ^ 20:24:17 [60/85] r4_eevdf_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=20.420 tg16=1.0739  bg_share=1.087
+      ^ 20:25:07 [61/85] r4_eevdf_noomp_t6_n8_c rc=0 sched=ok
+pp/tg = pp128=58.418 tg16=7.7515
+      ^ 20:25:31 [62/85] r4_eevdf_noomp_t6_n0_c rc=0 sched=ok
+pp/tg = pp128=38.551 tg16=7.8420  bg_share=1.001
+      ^ 20:26:00 [63/85] r4_eevdf_noomp_t4_n4_c rc=0 sched=ok
+pp/tg = pp128=25.903 tg16=0.4434  bg_share=1.110
+      ^ 20:27:09 [64/85] r4_eevdf_noomp_t6_n4_c rc=0 sched=ok
+pp/tg = pp128=57.040 tg16=7.6985  bg_share=1.002
+      ^ 20:27:36 [65/85] r4_eevdf_noomp_t6_n2_c rc=0 sched=ok
+pp/tg = pp128=21.475 tg16=6.2987
+      ^ 20:28:08 [66/85] r4_eevdf_noomp_t2_n0_c rc=0 sched=ok
+pp/tg = pp128=20.567 tg16=6.3301  bg_share=1.001
+      ^ 20:28:43 [67/85] r4_eevdf_noomp_t2_n4_c rc=0 sched=ok
+pp/tg = pp128=21.012 tg16=6.5648  bg_share=1.001
+      ^ 20:29:19 [68/85] r4_eevdf_noomp_t2_n2_c rc=0 sched=ok
+pp/tg = pp128=21.024 tg16=6.5652  bg_share=1.001
+      ^ 20:29:54 [69/85] r5_eevdf_noomp_t2_n2_c rc=0 sched=ok
+pp/tg = pp128=57.070 tg16=7.6895  bg_share=1.001
+      ^ 20:30:21 [70/85] r5_eevdf_noomp_t6_n1_c rc=0 sched=ok
+pp/tg = pp128=40.963 tg16=7.9086
+      ^ 20:30:47 [71/85] r5_eevdf_noomp_t4_n0_c rc=0 sched=ok
+pp/tg = pp128=40.881 tg16=7.9364  bg_share=1.001
+      ^ 20:31:16 [72/85] r5_eevdf_noomp_t4_n1_c rc=0 sched=ok
+pp/tg = pp128=21.436 tg16=6.4773
+      ^ 20:31:48 [73/85] r5_eevdf_noomp_t2_n0_c rc=0 sched=ok
+pp/tg = pp128=19.874 tg16=0.4415  bg_share=1.120
+      ^ 20:33:02 [74/85] r5_eevdf_noomp_t4_n8_c rc=0 sched=ok
+pp/tg = pp128=30.082 tg16=0.4432  bg_share=1.101
+      ^ 20:34:09 [75/85] r5_eevdf_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=39.710 tg16=7.9358  bg_share=1.001
+      ^ 20:34:38 [76/85] r5_eevdf_noomp_t4_n2_c rc=0 sched=ok
+pp/tg = pp128=20.428 tg16=6.3836  bg_share=1.001
+      ^ 20:35:14 [77/85] r5_eevdf_noomp_t2_n4_c rc=0 sched=ok
+pp/tg = pp128=23.986 tg16=0.8384  bg_share=1.038
+      ^ 20:36:08 [78/85] r5_eevdf_noomp_t6_n8_c rc=0 sched=ok
+pp/tg = pp128=58.290 tg16=7.7390
+      ^ 20:36:32 [79/85] r5_eevdf_noomp_t6_n0_c rc=0 sched=ok
+pp/tg = pp128=72.512 tg16=7.4963
+      ^ 20:36:55 [80/85] r5_eevdf_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=25.907 tg16=0.4441  bg_share=1.098
+      ^ 20:38:03 [81/85] r5_eevdf_noomp_t6_n4_c rc=0 sched=ok
+pp/tg = pp128=56.096 tg16=7.6877  bg_share=1.002
+      ^ 20:38:31 [82/85] r5_eevdf_noomp_t6_n2_c rc=0 sched=ok
+pp/tg = pp128=38.726 tg16=7.7803  bg_share=1.001
+      ^ 20:39:00 [83/85] r5_eevdf_noomp_t4_n4_c rc=0 sched=ok
+pp/tg = pp128=16.119 tg16=0.4385  bg_share=1.066
+      ^ 20:40:16 [84/85] r5_eevdf_noomp_t2_n8_c rc=0 sched=ok
+pp/tg = pp128=21.272 tg16=6.4045  bg_share=1.000
+      ^ 20:40:51 [85/85] r5_eevdf_noomp_t2_n1_c rc=0 sched=ok
+
+===== all runs done Sat Nov 28 20:41:06 UTC 2026 =====
+runs: 170 rows, 170 usable, 0 not usable
+
+T1 all results (tok/s; bg = background CPU share of its fair share, constant cells only)
+config           cell             test     n     mean      sd   median      min      max     bg  boosts/yields/kicks/lagdenied per run
+eevdf            noomp:2:0:c      pp128    5    21.49    0.16    21.48    21.29    21.73      -  
+eevdf            noomp:2:0:c      tg16     5     6.37    0.08     6.33     6.30     6.48      -  
+eevdf            noomp:2:1:c      pp128    5    21.25    0.16    21.30    20.97    21.37   1.00  
+eevdf            noomp:2:1:c      tg16     5     6.42    0.05     6.40     6.37     6.49   1.00  
+eevdf            noomp:2:2:c      pp128    5    20.97    0.11    21.01    20.77    21.04   1.00  
+eevdf            noomp:2:2:c      tg16     5     6.50    0.09     6.56     6.36     6.57   1.00  
+eevdf            noomp:2:4:c      pp128    5    20.43    0.09    20.42    20.32    20.57   1.00  
+eevdf            noomp:2:4:c      tg16     5     6.35    0.02     6.35     6.33     6.38   1.00  
+eevdf            noomp:2:8:c      pp128    5    12.47    2.54    12.56     8.97    16.12   1.06  
+eevdf            noomp:2:8:c      tg16     5     2.22    1.63     3.37     0.44     3.43   1.06  
+eevdf            noomp:4:0:c      pp128    5    40.73    0.19    40.73    40.54    40.96      -  
+eevdf            noomp:4:0:c      tg16     5     7.90    0.02     7.91     7.88     7.92      -  
+eevdf            noomp:4:1:c      pp128    5    40.74    0.26    40.84    40.28    40.88   1.00  
+eevdf            noomp:4:1:c      tg16     5     7.91    0.02     7.90     7.88     7.94   1.00  
+eevdf            noomp:4:2:c      pp128    5    40.00    0.29    40.04    39.70    40.32   1.00  
+eevdf            noomp:4:2:c      tg16     5     7.90    0.07     7.93     7.77     7.94   1.00  
+eevdf            noomp:4:4:c      pp128    5    38.88    0.28    38.85    38.55    39.28   1.00  
+eevdf            noomp:4:4:c      tg16     5     7.82    0.03     7.83     7.78     7.86   1.00  
+eevdf            noomp:4:8:c      pp128    5    18.19    2.64    16.70    16.04    22.02   1.11  
+eevdf            noomp:4:8:c      tg16     5     1.03    0.81     0.44     0.44     1.96   1.11  
+eevdf            noomp:6:0:c      pp128    5    58.24    0.16    58.29    58.00    58.42      -  
+eevdf            noomp:6:0:c      tg16     5     7.73    0.03     7.74     7.68     7.75      -  
+eevdf            noomp:6:1:c      pp128    5    57.14    0.19    57.07    56.94    57.38   1.00  
+eevdf            noomp:6:1:c      tg16     5     7.67    0.05     7.69     7.58     7.71   1.00  
+eevdf            noomp:6:2:c      pp128    5    56.52    0.44    56.67    56.02    57.04   1.00  
+eevdf            noomp:6:2:c      tg16     5     7.58    0.21     7.68     7.20     7.70   1.00  
+eevdf            noomp:6:4:c      pp128    5    25.85    0.07    25.90    25.77    25.91   1.10  
+eevdf            noomp:6:4:c      tg16     5     0.65    0.45     0.44     0.44     1.45   1.10  
+eevdf            noomp:6:8:c      pp128    5    22.08    1.63    21.22    20.42    23.99   1.07  
+eevdf            noomp:6:8:c      tg16     5     0.87    0.18     0.90     0.60     1.07   1.07  
+eevdf            noomp:8:0:c      pp128    5    71.09    2.67    72.51    67.26    73.19      -  
+eevdf            noomp:8:0:c      tg16     5     7.47    0.07     7.50     7.34     7.51      -  
+eevdf            noomp:8:2:c      pp128    5    31.31    2.33    30.23    30.08    35.46   1.10  
+eevdf            noomp:8:2:c      tg16     5     0.44    0.00     0.44     0.44     0.44   1.10  
+
+T2 load sweep, noomp build: 8 threads + N constant hogs (mean +- 95% CI, and % of the fair-share cap EEVDF noomp idle x 8/(8+N))
+  pp128   (EEVDF noomp idle t8 = 71.09)
+  config                         N=0                 N=2
+  eevdf           71.09+-3.31 (100%)  31.31+-2.90 ( 55%)
+  tg16   (EEVDF noomp idle t8 = 7.47)
+  config                         N=0                 N=2
+  eevdf            7.47+-0.09 (100%)   0.44+-0.00 (  7%)
+  background share (1.00 = the hogs got exactly their fair share; from the pp128+tg16 run)
+  config                         N=2
+  eevdf                         1.10
+
+T3 idle cost: t8 alone against EEVDF (mean, and median in case one run was disturbed)
+  eevdf            pp128  mean   71.09 ( +0.0%)   median   72.51 ( +0.0%)   n=5
+  eevdf            tg16   mean    7.47 ( +0.0%)   median    7.50 ( +0.0%)   n=5
+
+T4 dynamic load: N hogs 5 s on / 5 s off (throughput = 128 tokens / mean batch time)
+  no varying cells
+
+T5 no oversubscription: 4 threads + 4 constant hogs, against EEVDF
+  eevdf            pp128    38.88 +- 0.34  (+0.0% vs EEVDF)
+  eevdf            tg16      7.82 +- 0.04  (+0.0% vs EEVDF)
+results: /home/optimumpride/runs/dref-20261128-1945/results.csv
+summary: /home/optimumpride/runs/dref-20261128-1945/summary.txt

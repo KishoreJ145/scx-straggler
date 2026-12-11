@@ -1,0 +1,22 @@
+measure (mean over reps)                        eevdf_n2   sx_none_s1_n2     sx_DT_s1_n2   sx_DT_s1_idle
+tg8 under perf                                      0.44            1.54            2.66            7.24
+tg8 under bpftrace                                  0.46            1.63            3.02            7.16
+llama switches                                  11601.20        14149.20        12934.80          420.60
+wait per switch p50 ms                              2.84            0.32            0.13            0.00
+p90 ms                                              3.18            1.17            0.95            0.05
+p99 ms                                              4.49            2.53            1.18            0.76
+switches waiting >=1 ms %                          94.64           19.96            5.18            0.42
+llama CPUs                                          5.79            5.00            4.36            3.26
+hog CPUs                                            1.85            1.76            1.89            0.00
+barrier calls per thread per token                790.00          790.00          790.00          790.00
+mean barrier wait us                             2617.62          628.58          273.86           12.66
+barrier waits >=1 ms %                             79.22           26.32            5.27            0.03
+barrier waits >=3 ms %                             28.32            1.52            0.00            0.00
+share of barrier time in waits >=1 ms %            99.04           73.36           24.98            2.28
+thread time spent waiting in barriers %            95.02           80.74           65.24            7.14
+PREFILL pp64 tok/s under bpftrace                  21.26           38.64           45.71           71.42
+pp64 barrier calls (8 threads)                   6320.00         6320.00         6320.00         6320.00
+pp64 mean barrier wait us                        2538.96          797.78          475.46           54.94
+pp64 barrier waits >=1 ms %                        77.01           29.43           12.92            0.17
+pp64 thread time waiting in barriers %             66.42           38.04           26.80            4.82
+reps: eevdf_n2 5, sx_none_s1_n2 5, sx_DT_s1_n2 5, sx_DT_s1_idle 5

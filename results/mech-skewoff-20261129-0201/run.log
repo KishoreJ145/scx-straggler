@@ -1,0 +1,51 @@
+mech.sh  Sun Nov 29 02:01:55 UTC 2026  7.3.0-10-generic  reps 5  -> /home/optimumpride/mech-skewoff-20261129-0201
+timers paused: sysstat-collect.timer sysstat-summary.timer sysstat-rotate.timer motd-news.timer upki-fetch.timer dpkg-db-backup.timer systemd-tmpfiles-clean.timer e2scrub_all.timer xfs_scrub_all.timer fstrim.timer
+record: /home/optimumpride/records/record-20261129-0201.txt
+warm-up done
+probe check: barrier calls = 50560 (8 x 790 x 8, exact)
+02:03:05 [1/20] eevdf_n2_r1 ok:  tg_perf=0.443  delay_p50_ms=2.835  wait_mean_us=2719.3  thread_time_in_barrier_pct=95.3 
+02:03:46 [2/20] sx_none_s1_n2_r1 ok:  tg_perf=1.587  delay_p50_ms=0.326  wait_mean_us=662.0  thread_time_in_barrier_pct=81.6 
+02:04:23 [3/20] sx_DT_s1_n2_r1 ok:  tg_perf=2.692  delay_p50_ms=0.130  wait_mean_us=285.3  thread_time_in_barrier_pct=66.1 
+02:04:49 [4/20] sx_DT_s1_idle_r1 ok:  tg_perf=7.266  delay_p50_ms=0.000  wait_mean_us=10.4  thread_time_in_barrier_pct=6.0 
+02:05:54 [5/20] eevdf_n2_r2 ok:  tg_perf=0.443  delay_p50_ms=2.835  wait_mean_us=2221.1  thread_time_in_barrier_pct=93.9 
+02:06:35 [6/20] sx_none_s1_n2_r2 ok:  tg_perf=1.518  delay_p50_ms=0.326  wait_mean_us=624.8  thread_time_in_barrier_pct=80.6 
+02:07:12 [7/20] sx_DT_s1_n2_r2 ok:  tg_perf=2.689  delay_p50_ms=0.127  wait_mean_us=264.6  thread_time_in_barrier_pct=64.6 
+02:07:38 [8/20] sx_DT_s1_idle_r2 ok:  tg_perf=7.269  delay_p50_ms=0.000  wait_mean_us=10.4  thread_time_in_barrier_pct=6.0 
+02:08:45 [9/20] eevdf_n2_r3 ok:  tg_perf=0.443  delay_p50_ms=2.836  wait_mean_us=2708.1  thread_time_in_barrier_pct=95.3 
+02:09:26 [10/20] sx_none_s1_n2_r3 ok:  tg_perf=1.509  delay_p50_ms=0.315  wait_mean_us=620.9  thread_time_in_barrier_pct=80.5 
+02:10:03 [11/20] sx_DT_s1_n2_r3 ok:  tg_perf=2.614  delay_p50_ms=0.134  wait_mean_us=275.8  thread_time_in_barrier_pct=65.7 
+02:10:29 [12/20] sx_DT_s1_idle_r3 ok:  tg_perf=7.255  delay_p50_ms=0.000  wait_mean_us=15.1  thread_time_in_barrier_pct=8.4 
+02:11:37 [13/20] eevdf_n2_r4 ok:  tg_perf=0.440  delay_p50_ms=2.839  wait_mean_us=2716.7  thread_time_in_barrier_pct=95.3 
+02:12:18 [14/20] sx_none_s1_n2_r4 ok:  tg_perf=1.532  delay_p50_ms=0.325  wait_mean_us=618.2  thread_time_in_barrier_pct=80.6 
+02:12:55 [15/20] sx_DT_s1_n2_r4 ok:  tg_perf=2.658  delay_p50_ms=0.130  wait_mean_us=265.0  thread_time_in_barrier_pct=64.7 
+02:13:21 [16/20] sx_DT_s1_idle_r4 ok:  tg_perf=7.182  delay_p50_ms=0.000  wait_mean_us=16.5  thread_time_in_barrier_pct=9.1 
+02:14:29 [17/20] eevdf_n2_r5 ok:  tg_perf=0.445  delay_p50_ms=2.834  wait_mean_us=2722.9  thread_time_in_barrier_pct=95.3 
+02:15:10 [18/20] sx_none_s1_n2_r5 ok:  tg_perf=1.548  delay_p50_ms=0.300  wait_mean_us=617.0  thread_time_in_barrier_pct=80.4 
+02:15:47 [19/20] sx_DT_s1_n2_r5 ok:  tg_perf=2.629  delay_p50_ms=0.143  wait_mean_us=278.6  thread_time_in_barrier_pct=65.1 
+02:16:13 [20/20] sx_DT_s1_idle_r5 ok:  tg_perf=7.244  delay_p50_ms=0.000  wait_mean_us=10.9  thread_time_in_barrier_pct=6.2 
+
+===== all runs done Sun Nov 29 02:16:23 UTC 2026 =====
+measure (mean over reps)                        eevdf_n2   sx_none_s1_n2     sx_DT_s1_n2   sx_DT_s1_idle
+tg8 under perf                                      0.44            1.54            2.66            7.24
+tg8 under bpftrace                                  0.46            1.63            3.02            7.16
+llama switches                                  11601.20        14149.20        12934.80          420.60
+wait per switch p50 ms                              2.84            0.32            0.13            0.00
+p90 ms                                              3.18            1.17            0.95            0.05
+p99 ms                                              4.49            2.53            1.18            0.76
+switches waiting >=1 ms %                          94.64           19.96            5.18            0.42
+llama CPUs                                          5.79            5.00            4.36            3.26
+hog CPUs                                            1.85            1.76            1.89            0.00
+barrier calls per thread per token                790.00          790.00          790.00          790.00
+mean barrier wait us                             2617.62          628.58          273.86           12.66
+barrier waits >=1 ms %                             79.22           26.32            5.27            0.03
+barrier waits >=3 ms %                             28.32            1.52            0.00            0.00
+share of barrier time in waits >=1 ms %            99.04           73.36           24.98            2.28
+thread time spent waiting in barriers %            95.02           80.74           65.24            7.14
+PREFILL pp64 tok/s under bpftrace                  21.26           38.64           45.71           71.42
+pp64 barrier calls (8 threads)                   6320.00         6320.00         6320.00         6320.00
+pp64 mean barrier wait us                        2538.96          797.78          475.46           54.94
+pp64 barrier waits >=1 ms %                        77.01           29.43           12.92            0.17
+pp64 thread time waiting in barriers %             66.42           38.04           26.80            4.82
+reps: eevdf_n2 5, sx_none_s1_n2 5, sx_DT_s1_n2 5, sx_DT_s1_idle 5
+results: /home/optimumpride/mech-skewoff-20261129-0201/results.txt
+summary: /home/optimumpride/mech-skewoff-20261129-0201/summary.txt

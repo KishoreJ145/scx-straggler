@@ -1,0 +1,96 @@
+mech.sh  Wed Nov 25 00:50:53 UTC 2026  7.3.0-10-generic  reps 5  -> /home/optimumpride/mech-20261125-0050
+timers paused: sysstat-collect.timer sysstat-summary.timer sysstat-rotate.timer motd-news.timer upki-fetch.timer dpkg-db-backup.timer systemd-tmpfiles-clean.timer e2scrub_all.timer xfs_scrub_all.timer fstrim.timer
+record: /home/optimumpride/records/record-20261125-0050.txt
+warm-up done
+probe check: barrier calls = 50560 (8 x 790 x 8, exact)
+00:51:24 [1/50] eevdf_idle_r1 ok:  tg_perf=7.602  delay_p50_ms=0.027  wait_mean_us=15.0  thread_time_in_barrier_pct=7.7 
+00:52:31 [2/50] eevdf_n2_r1 ok:  tg_perf=0.443  delay_p50_ms=2.836  wait_mean_us=2720.8  thread_time_in_barrier_pct=95.4 
+00:53:16 [3/50] eevdf_s1_n2_r1 ok:  tg_perf=1.104  delay_p50_ms=1.035  wait_mean_us=1022.1  thread_time_in_barrier_pct=88.6 
+00:53:57 [4/50] sx_none_s1_n2_r1 ok:  tg_perf=1.564  delay_p50_ms=0.329  wait_mean_us=631.9  thread_time_in_barrier_pct=81.2 
+00:54:34 [5/50] sx_DT_s1_n2_r1 ok:  tg_perf=2.710  delay_p50_ms=0.124  wait_mean_us=279.5  thread_time_in_barrier_pct=66.4 
+00:55:00 [6/50] sx_DT_s1_idle_r1 ok:  tg_perf=7.435  delay_p50_ms=0.000  wait_mean_us=10.6  thread_time_in_barrier_pct=6.2 
+00:55:44 [7/50] cosmos_n2_r1 ok:  tg_perf=1.356  delay_p50_ms=0.139  wait_mean_us=849.3  thread_time_in_barrier_pct=86.2 
+00:56:10 [8/50] omp_pas_idle_r1 ok:  tg_perf=5.221  delay_p50_ms=0.020  wait_mean_us=88.0  thread_time_in_barrier_pct=36.4 
+00:56:42 [9/50] omp_pas_n2_r1 ok:  tg_perf=5.388  delay_p50_ms=0.020  wait_mean_us=115.0  thread_time_in_barrier_pct=49.2 
+00:57:16 [10/50] omp_pas_DT_n2_r1 ok:  tg_perf=5.172  delay_p50_ms=0.020  wait_mean_us=124.8  thread_time_in_barrier_pct=50.8 
+00:57:41 [11/50] eevdf_idle_r2 ok:  tg_perf=7.572  delay_p50_ms=0.026  wait_mean_us=10.8  thread_time_in_barrier_pct=6.3 
+00:58:44 [12/50] eevdf_n2_r2 ok:  tg_perf=0.635  delay_p50_ms=2.835  wait_mean_us=2723.0  thread_time_in_barrier_pct=95.5 
+00:59:28 [13/50] eevdf_s1_n2_r2 ok:  tg_perf=1.091  delay_p50_ms=1.036  wait_mean_us=1027.8  thread_time_in_barrier_pct=88.6 
+01:00:10 [14/50] sx_none_s1_n2_r2 ok:  tg_perf=1.539  delay_p50_ms=0.335  wait_mean_us=652.6  thread_time_in_barrier_pct=81.7 
+01:00:46 [15/50] sx_DT_s1_n2_r2 ok:  tg_perf=2.735  delay_p50_ms=0.124  wait_mean_us=272.9  thread_time_in_barrier_pct=65.9 
+01:01:12 [16/50] sx_DT_s1_idle_r2 ok:  tg_perf=7.414  delay_p50_ms=0.000  wait_mean_us=11.8  thread_time_in_barrier_pct=6.9 
+01:01:56 [17/50] cosmos_n2_r2 ok:  tg_perf=1.303  delay_p50_ms=0.140  wait_mean_us=825.8  thread_time_in_barrier_pct=86.0 
+01:02:22 [18/50] omp_pas_idle_r2 ok:  tg_perf=5.213  delay_p50_ms=0.020  wait_mean_us=89.9  thread_time_in_barrier_pct=36.6 
+01:02:54 [19/50] omp_pas_n2_r2 ok:  tg_perf=5.417  delay_p50_ms=0.020  wait_mean_us=116.3  thread_time_in_barrier_pct=49.4 
+01:03:29 [20/50] omp_pas_DT_n2_r2 ok:  tg_perf=5.179  delay_p50_ms=0.020  wait_mean_us=120.1  thread_time_in_barrier_pct=50.2 
+01:03:54 [21/50] eevdf_idle_r3 ok:  tg_perf=7.637  delay_p50_ms=0.027  wait_mean_us=11.0  thread_time_in_barrier_pct=6.4 
+01:05:01 [22/50] eevdf_n2_r3 ok:  tg_perf=0.444  delay_p50_ms=2.837  wait_mean_us=2718.7  thread_time_in_barrier_pct=95.5 
+01:05:46 [23/50] eevdf_s1_n2_r3 ok:  tg_perf=1.078  delay_p50_ms=1.037  wait_mean_us=1030.6  thread_time_in_barrier_pct=88.4 
+01:06:28 [24/50] sx_none_s1_n2_r3 ok:  tg_perf=1.470  delay_p50_ms=0.289  wait_mean_us=649.8  thread_time_in_barrier_pct=81.6 
+01:07:05 [25/50] sx_DT_s1_n2_r3 ok:  tg_perf=2.722  delay_p50_ms=0.130  wait_mean_us=288.3  thread_time_in_barrier_pct=67.4 
+01:07:31 [26/50] sx_DT_s1_idle_r3 ok:  tg_perf=7.298  delay_p50_ms=0.000  wait_mean_us=10.5  thread_time_in_barrier_pct=6.2 
+01:08:15 [27/50] cosmos_n2_r3 ok:  tg_perf=1.310  delay_p50_ms=0.131  wait_mean_us=844.2  thread_time_in_barrier_pct=86.2 
+01:08:40 [28/50] omp_pas_idle_r3 ok:  tg_perf=5.217  delay_p50_ms=0.020  wait_mean_us=88.7  thread_time_in_barrier_pct=36.6 
+01:09:13 [29/50] omp_pas_n2_r3 ok:  tg_perf=5.410  delay_p50_ms=0.020  wait_mean_us=115.2  thread_time_in_barrier_pct=49.3 
+01:09:47 [30/50] omp_pas_DT_n2_r3 ok:  tg_perf=5.177  delay_p50_ms=0.020  wait_mean_us=118.7  thread_time_in_barrier_pct=49.9 
+01:10:12 [31/50] eevdf_idle_r4 ok:  tg_perf=7.602  delay_p50_ms=0.018  wait_mean_us=9.8  thread_time_in_barrier_pct=5.8 
+01:11:20 [32/50] eevdf_n2_r4 ok:  tg_perf=0.443  delay_p50_ms=2.837  wait_mean_us=2725.2  thread_time_in_barrier_pct=95.5 
+01:12:04 [33/50] eevdf_s1_n2_r4 ok:  tg_perf=1.126  delay_p50_ms=1.037  wait_mean_us=1021.7  thread_time_in_barrier_pct=88.6 
+01:12:46 [34/50] sx_none_s1_n2_r4 ok:  tg_perf=1.519  delay_p50_ms=0.329  wait_mean_us=647.7  thread_time_in_barrier_pct=81.7 
+01:13:23 [35/50] sx_DT_s1_n2_r4 ok:  tg_perf=2.678  delay_p50_ms=0.125  wait_mean_us=279.5  thread_time_in_barrier_pct=66.7 
+01:13:49 [36/50] sx_DT_s1_idle_r4 ok:  tg_perf=7.442  delay_p50_ms=0.000  wait_mean_us=15.0  thread_time_in_barrier_pct=8.5 
+01:14:32 [37/50] cosmos_n2_r4 ok:  tg_perf=1.339  delay_p50_ms=0.134  wait_mean_us=834.2  thread_time_in_barrier_pct=86.1 
+01:14:58 [38/50] omp_pas_idle_r4 ok:  tg_perf=5.214  delay_p50_ms=0.020  wait_mean_us=88.1  thread_time_in_barrier_pct=36.4 
+01:15:31 [39/50] omp_pas_n2_r4 ok:  tg_perf=5.397  delay_p50_ms=0.020  wait_mean_us=116.1  thread_time_in_barrier_pct=49.4 
+01:16:05 [40/50] omp_pas_DT_n2_r4 ok:  tg_perf=5.147  delay_p50_ms=0.020  wait_mean_us=118.9  thread_time_in_barrier_pct=49.9 
+01:16:30 [41/50] eevdf_idle_r5 ok:  tg_perf=7.627  delay_p50_ms=0.027  wait_mean_us=10.4  thread_time_in_barrier_pct=6.1 
+01:17:37 [42/50] eevdf_n2_r5 ok:  tg_perf=0.444  delay_p50_ms=2.837  wait_mean_us=2725.4  thread_time_in_barrier_pct=95.5 
+01:18:20 [43/50] eevdf_s1_n2_r5 ok:  tg_perf=1.101  delay_p50_ms=1.035  wait_mean_us=771.1  thread_time_in_barrier_pct=84.1 
+01:19:02 [44/50] sx_none_s1_n2_r5 ok:  tg_perf=1.564  delay_p50_ms=0.274  wait_mean_us=677.4  thread_time_in_barrier_pct=82.4 
+01:19:38 [45/50] sx_DT_s1_n2_r5 ok:  tg_perf=2.732  delay_p50_ms=0.125  wait_mean_us=259.3  thread_time_in_barrier_pct=64.9 
+01:20:04 [46/50] sx_DT_s1_idle_r5 ok:  tg_perf=7.236  delay_p50_ms=0.000  wait_mean_us=10.8  thread_time_in_barrier_pct=6.3 
+01:20:48 [47/50] cosmos_n2_r5 ok:  tg_perf=1.357  delay_p50_ms=0.142  wait_mean_us=858.2  thread_time_in_barrier_pct=86.4 
+01:21:14 [48/50] omp_pas_idle_r5 ok:  tg_perf=5.163  delay_p50_ms=0.020  wait_mean_us=88.4  thread_time_in_barrier_pct=36.6 
+01:21:46 [49/50] omp_pas_n2_r5 ok:  tg_perf=5.418  delay_p50_ms=0.020  wait_mean_us=114.6  thread_time_in_barrier_pct=49.0 
+01:22:21 [50/50] omp_pas_DT_n2_r5 ok:  tg_perf=5.182  delay_p50_ms=0.020  wait_mean_us=120.3  thread_time_in_barrier_pct=50.1 
+
+===== probe cost: 10 pairs of tg32 at t8, no probe (A) vs probe-only loader (B), ABBA order =====   [01:22:31 UTC]
+pair 1 (A B): no_probe=7.662570 probe=7.430615 | arrivals=202240 barriers=25280 straggler_runs=0
+pair 2 (B A): no_probe=7.667742 probe=7.471082 | arrivals=202240 barriers=25280 straggler_runs=0
+pair 3 (A B): no_probe=7.621669 probe=7.451662 | arrivals=202240 barriers=25280 straggler_runs=0
+pair 4 (B A): no_probe=7.652700 probe=7.322414 | arrivals=202240 barriers=25280 straggler_runs=0
+pair 5 (A B): no_probe=7.650189 probe=7.466820 | arrivals=202240 barriers=25280 straggler_runs=0
+pair 6 (B A): no_probe=7.646774 probe=7.464497 | arrivals=202240 barriers=25280 straggler_runs=0
+pair 7 (A B): no_probe=7.649938 probe=7.470927 | arrivals=202240 barriers=25280 straggler_runs=0
+pair 8 (B A): no_probe=7.652677 probe=7.432122 | arrivals=202240 barriers=25280 straggler_runs=0
+pair 9 (A B): no_probe=7.665049 probe=7.439955 | arrivals=202240 barriers=25280 straggler_runs=0
+pair 10 (B A): no_probe=7.640396 probe=7.480581 | arrivals=202240 barriers=25280 straggler_runs=0
+probe cost: mean 2.72% (95% CI 2.26 to 3.18), median 2.48%, 10 pairs; exact counts in 10 of 10 probe runs
+
+===== all runs done Wed Nov 25 01:25:46 UTC 2026 =====
+measure (mean over reps)                      eevdf_idle        eevdf_n2     eevdf_s1_n2   sx_none_s1_n2     sx_DT_s1_n2   sx_DT_s1_idle       cosmos_n2    omp_pas_idle      omp_pas_n2   omp_pas_DT_n2
+tg8 under perf                                      7.61            0.48            1.10            1.53            2.72            7.37            1.33            5.21            5.41            5.17
+tg8 under bpftrace                                  7.24            0.44            1.15            1.59            3.04            7.37            1.30            5.22            5.40            5.27
+llama switches                                     95.20        10838.20        11349.40        14276.60        12627.80          404.40        21411.40        44325.40        45437.60        44751.20
+wait per switch p50 ms                              0.02            2.84            1.04            0.31            0.13            0.00            0.14            0.02            0.02            0.02
+p90 ms                                              0.18            3.23            1.48            1.17            0.96            0.08            1.02            0.03            0.03            0.02
+p99 ms                                              1.40            4.44            2.69            2.49            1.19            0.63            1.97            0.05            1.01            0.97
+switches waiting >=1 ms %                           1.32           94.72           92.44           19.80            5.20            0.44           15.40            0.02            1.28            0.72
+llama CPUs                                          2.85            5.78            5.19            5.31            4.88            3.54            5.11            2.89            2.69            2.84
+hog CPUs                                            0.00            1.84            1.88            1.85            2.10            0.00            1.82            0.00            2.37            2.41
+barrier calls per thread per token                790.00          790.00          790.00          790.00          790.00          790.00          790.00          790.00          790.00          790.00
+mean barrier wait us                               11.40         2722.62          974.66          651.88          275.90           11.74          842.34           88.62          115.44          120.56
+barrier waits >=1 ms %                              0.00           81.94           55.85           27.10            5.29            0.01           36.52            0.02            2.35            2.23
+barrier waits >=3 ms %                              0.00           29.62            0.53            1.72            0.00            0.00            0.50            0.00            0.03            0.00
+share of barrier time in waits >=1 ms %             0.50           98.96           83.66           73.94           24.92            1.38           69.16            0.28           24.06           20.82
+thread time spent waiting in barriers %             6.46           95.48           87.66           81.72           66.26            6.82           86.18           36.52           49.26           50.18
+PREFILL pp64 tok/s under bpftrace                  71.56           20.90           33.00           38.38           46.28           70.96           38.07           66.99           49.93           53.89
+pp64 barrier calls (8 threads)                   6320.00         6320.00         6320.00         6320.00         6320.00         6320.00         6320.00         6320.00         6320.00         6320.00
+pp64 mean barrier wait us                          50.56         2597.96         1136.16          814.82          468.28           64.20          832.84          143.08          374.74          264.52
+pp64 barrier waits >=1 ms %                         0.30           77.68           51.10           30.14           12.29            0.29           31.33            0.66           11.22            8.40
+pp64 thread time waiting in barriers %              4.48           66.94           46.30           38.58           26.72            5.60           39.10           11.82           23.10           17.58
+reps: eevdf_idle 5, eevdf_n2 5, eevdf_s1_n2 5, sx_none_s1_n2 5, sx_DT_s1_n2 5, sx_DT_s1_idle 5, cosmos_n2 5, omp_pas_idle 5, omp_pas_n2 5, omp_pas_DT_n2 5
+
+probe cost: mean 2.72% (95% CI 2.26 to 3.18), median 2.48%, 10 pairs; exact counts in 10 of 10 probe runs
+results: /home/optimumpride/mech-20261125-0050/results.txt
+summary: /home/optimumpride/mech-20261125-0050/summary.txt

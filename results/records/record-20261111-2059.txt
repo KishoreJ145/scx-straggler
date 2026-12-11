@@ -1,0 +1,55 @@
+== date
+2026-11-11T20:59:41+00:00
+== kernel
+7.3.0-10-generic
+Ubuntu 7.3.0-10.10-generic 7.3.0
+== config
+CONFIG_BPF_JIT=y
+CONFIG_PREEMPT_LAZY=y
+CONFIG_PREEMPT_DYNAMIC=y
+CONFIG_SCHED_CLASS_EXT=y
+CONFIG_SCHED_CACHE=y
+CONFIG_HZ=1000
+CONFIG_UPROBES=y
+CONFIG_DEBUG_INFO_BTF=y
+== sched (base_slice_ns, preempt)
+2800000
+full (lazy) 
+== sched features
+PLACE_LAG PLACE_DEADLINE_INITIAL PLACE_REL_DEADLINE RUN_TO_PARITY PREEMPT_SHORT NO_NEXT_BUDDY PICK_BUDDY CACHE_HOT_BUDDY DELAY_DEQUEUE DELAY_ZERO NO_PARANOID_AVG WAKEUP_PREEMPTION HRTICK HRTICK_DL NONTASK_CAPACITY TTWU_QUEUE SIS_UTIL NO_WARN_DOUBLE_CLOCK NO_RT_PUSH_IPI NO_RT_RUNTIME_SHARE NO_LB_MIN ATTACH_AGE_LOAD WA_IDLE WA_WEIGHT WA_BIAS UTIL_EST NO_LATENCY_WARN NI_RANDOM NI_RATE 
+== sched_ext state
+disabled
+== cpu and memory
+CPU(s):                                  8
+Model name:                              AMD Ryzen 7 5800XT 8-Core Processor
+Thread(s) per core:                      1
+Core(s) per socket:                      8
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       547Mi        14Gi       1.4Mi       330Mi        14Gi
+== tools
+gcc (Ubuntu 15.3.0-4ubuntu1) 15.3.0
+Ubuntu clang version 22.1.8 (1ubuntu1)
+rustc 1.97.1 (8bab26f4f 2026-07-14) (built from a source tarball)
+bpftrace v0.25.0
+bpftool v7.8.0
+== repos
+/home/optimumpride/linux-7.3 c03c1a14
+/home/optimumpride/scx 5d5ebf506
+/home/optimumpride/llama.cpp a4d4f2fd4
+== held packages
+linux-generic
+linux-headers-generic
+linux-image-generic
+== host (from ~/records/host.txt)
+ Windows build: 26H2
+   VMware Workstation: 26H1u1
+   VBS: Not enabled 
+   BIOS: SVM Enabled, XMP Disabled, ECO mode off
+   RAM: 2666 MT/s
+   Power plan: High performance
+   VM: 1 socket x 8 cores, 16 GB, vPMC ticked
+   vCPU affinity: 0x5555 on vmware-vmx from 3.7 on (tests before 3.7 ran unpinned) 
+3.7 host noise: as-is tg32 t8 = 7.11 +- 0.12; affinity 0x5555 = 7.50 +- 0.01; decision: PINNED, re-apply after every VM start (pin-vm.ps1); coreinfo: SMT siblings adjacent
+solo_rate (stress-ng --cpu 1 int64, 30s): run1=4231.14 run2=4275.94 bogo-ops/s real time
+Boot: possible_cpus=8 added Nov 11 (VMware advertised hotplug CPU slots; scx_bpfland needs nr_cpu_ids == present CPUs; dmesg now: 8 present plus 0 hotplug)
+Probe cost pinned (audit Nov 11): 2.39%; uprobe 2.25 us/hit; 790 barriers/token; tg32 t8 pinned 7.48 +- 0.03; solo_rate mean 4253; gcc is 15.3.0 (doc said 15.2)

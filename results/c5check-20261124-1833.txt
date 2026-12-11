@@ -1,0 +1,138 @@
+c5check.sh  Tue Nov 24 18:33:24 UTC 2026  7.3.0-10-generic  slices(us): 1000 3000  600s each
+
+===== DT -s 1000 for 600 s under 16 hogs =====   [18:33:24 UTC]
+  run 1 done at +9s, scheduler enabled
+  run 2 done at +19s, scheduler enabled
+  run 3 done at +28s, scheduler enabled
+  run 4 done at +38s, scheduler enabled
+  run 5 done at +47s, scheduler enabled
+  run 6 done at +56s, scheduler enabled
+  run 7 done at +66s, scheduler enabled
+  run 8 done at +75s, scheduler enabled
+  run 9 done at +85s, scheduler enabled
+  run 10 done at +94s, scheduler enabled
+  run 11 done at +104s, scheduler enabled
+  run 12 done at +113s, scheduler enabled
+  run 13 done at +123s, scheduler enabled
+  run 14 done at +132s, scheduler enabled
+  run 15 done at +142s, scheduler enabled
+  run 16 done at +151s, scheduler enabled
+  run 17 done at +161s, scheduler enabled
+  run 18 done at +170s, scheduler enabled
+  run 19 done at +180s, scheduler enabled
+  run 20 done at +189s, scheduler enabled
+  run 21 done at +199s, scheduler enabled
+  run 22 done at +208s, scheduler enabled
+  run 23 done at +218s, scheduler enabled
+  run 24 done at +227s, scheduler enabled
+  run 25 done at +237s, scheduler enabled
+  run 26 done at +246s, scheduler enabled
+  run 27 done at +256s, scheduler enabled
+  run 28 done at +265s, scheduler enabled
+  run 29 done at +275s, scheduler enabled
+  run 30 done at +284s, scheduler enabled
+  run 31 done at +294s, scheduler enabled
+  run 32 done at +303s, scheduler enabled
+  run 33 done at +313s, scheduler enabled
+  run 34 done at +322s, scheduler enabled
+  run 35 done at +332s, scheduler enabled
+  run 36 done at +341s, scheduler enabled
+  run 37 done at +350s, scheduler enabled
+  run 38 done at +360s, scheduler enabled
+  run 39 done at +369s, scheduler enabled
+  run 40 done at +379s, scheduler enabled
+  run 41 done at +388s, scheduler enabled
+  run 42 done at +398s, scheduler enabled
+  run 43 done at +407s, scheduler enabled
+  run 44 done at +417s, scheduler enabled
+  run 45 done at +426s, scheduler enabled
+  run 46 done at +436s, scheduler enabled
+  run 47 done at +445s, scheduler enabled
+  run 48 done at +454s, scheduler enabled
+  run 49 done at +464s, scheduler enabled
+  run 50 done at +473s, scheduler enabled
+  run 51 done at +483s, scheduler enabled
+  run 52 done at +492s, scheduler enabled
+  run 53 done at +502s, scheduler enabled
+  run 54 done at +511s, scheduler enabled
+  run 55 done at +521s, scheduler enabled
+  run 56 done at +530s, scheduler enabled
+  run 57 done at +540s, scheduler enabled
+  run 58 done at +550s, scheduler enabled
+  run 59 done at +559s, scheduler enabled
+  run 60 done at +569s, scheduler enabled
+  run 61 done at +578s, scheduler enabled
+  run 62 done at +588s, scheduler enabled
+  run 63 done at +597s, scheduler enabled
+PASS  DT -s 1000: scheduler stayed enabled through the overload
+INFO  DT -s 1000: llama-bench runs finished: 63 of 63; policy: boosts=698548 lag_denied=0 tick_yields=547397 kicks=0
+INFO  DT -s 1000: background bogo-ops-per-second-real-time: 24026.445929
+PASS  DT -s 1000: unloaded cleanly
+PASS  DT -s 1000: no watchdog or error lines from sched_ext
+
+===== DT -s 3000 for 600 s under 16 hogs =====   [18:43:40 UTC]
+  run 1 done at +11s, scheduler enabled
+  run 2 done at +21s, scheduler enabled
+  run 3 done at +31s, scheduler enabled
+  run 4 done at +42s, scheduler enabled
+  run 5 done at +52s, scheduler enabled
+  run 6 done at +62s, scheduler enabled
+  run 7 done at +73s, scheduler enabled
+  run 8 done at +83s, scheduler enabled
+  run 9 done at +94s, scheduler enabled
+  run 10 done at +104s, scheduler enabled
+  run 11 done at +115s, scheduler enabled
+  run 12 done at +125s, scheduler enabled
+  run 13 done at +135s, scheduler enabled
+  run 14 done at +146s, scheduler enabled
+  run 15 done at +156s, scheduler enabled
+  run 16 done at +167s, scheduler enabled
+  run 17 done at +177s, scheduler enabled
+  run 18 done at +187s, scheduler enabled
+  run 19 done at +198s, scheduler enabled
+  run 20 done at +208s, scheduler enabled
+  run 21 done at +218s, scheduler enabled
+  run 22 done at +229s, scheduler enabled
+  run 23 done at +239s, scheduler enabled
+  run 24 done at +249s, scheduler enabled
+  run 25 done at +260s, scheduler enabled
+  run 26 done at +270s, scheduler enabled
+  run 27 done at +280s, scheduler enabled
+  run 28 done at +291s, scheduler enabled
+  run 29 done at +301s, scheduler enabled
+  run 30 done at +311s, scheduler enabled
+  run 31 done at +322s, scheduler enabled
+  run 32 done at +332s, scheduler enabled
+  run 33 done at +343s, scheduler enabled
+  run 34 done at +353s, scheduler enabled
+  run 35 done at +364s, scheduler enabled
+  run 36 done at +374s, scheduler enabled
+  run 37 done at +384s, scheduler enabled
+  run 38 done at +395s, scheduler enabled
+  run 39 done at +405s, scheduler enabled
+  run 40 done at +416s, scheduler enabled
+  run 41 done at +426s, scheduler enabled
+  run 42 done at +437s, scheduler enabled
+  run 43 done at +447s, scheduler enabled
+  run 44 done at +457s, scheduler enabled
+  run 45 done at +468s, scheduler enabled
+  run 46 done at +478s, scheduler enabled
+  run 47 done at +488s, scheduler enabled
+  run 48 done at +499s, scheduler enabled
+  run 49 done at +509s, scheduler enabled
+  run 50 done at +520s, scheduler enabled
+  run 51 done at +530s, scheduler enabled
+  run 52 done at +540s, scheduler enabled
+  run 53 done at +551s, scheduler enabled
+  run 54 done at +561s, scheduler enabled
+  run 55 done at +572s, scheduler enabled
+  run 56 done at +582s, scheduler enabled
+  run 57 done at +592s, scheduler enabled
+PASS  DT -s 3000: scheduler stayed enabled through the overload
+INFO  DT -s 3000: llama-bench runs finished: 57 of 57; policy: boosts=665330 lag_denied=0 tick_yields=631242 kicks=0
+INFO  DT -s 3000: background bogo-ops-per-second-real-time: 23637.450966
+PASS  DT -s 3000: unloaded cleanly
+PASS  DT -s 3000: no watchdog or error lines from sched_ext
+
+===== SUMMARY: 6 passed, 0 failed   (Tue Nov 24 18:53:56 UTC 2026) =====
+saved: /home/optimumpride/c5check-20261124-1833.txt

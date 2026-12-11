@@ -1,0 +1,11 @@
+pair 1 (A B): no_probe=7.662570 probe=7.430615 | arrivals=202240 barriers=25280 straggler_runs=0
+pair 2 (B A): no_probe=7.667742 probe=7.471082 | arrivals=202240 barriers=25280 straggler_runs=0
+pair 3 (A B): no_probe=7.621669 probe=7.451662 | arrivals=202240 barriers=25280 straggler_runs=0
+pair 4 (B A): no_probe=7.652700 probe=7.322414 | arrivals=202240 barriers=25280 straggler_runs=0
+pair 5 (A B): no_probe=7.650189 probe=7.466820 | arrivals=202240 barriers=25280 straggler_runs=0
+pair 6 (B A): no_probe=7.646774 probe=7.464497 | arrivals=202240 barriers=25280 straggler_runs=0
+pair 7 (A B): no_probe=7.649938 probe=7.470927 | arrivals=202240 barriers=25280 straggler_runs=0
+pair 8 (B A): no_probe=7.652677 probe=7.432122 | arrivals=202240 barriers=25280 straggler_runs=0
+pair 9 (A B): no_probe=7.665049 probe=7.439955 | arrivals=202240 barriers=25280 straggler_runs=0
+pair 10 (B A): no_probe=7.640396 probe=7.480581 | arrivals=202240 barriers=25280 straggler_runs=0
+probe cost: mean 2.72% (95% CI 2.26 to 3.18), median 2.48%, 10 pairs; exact counts in 10 of 10 probe runs

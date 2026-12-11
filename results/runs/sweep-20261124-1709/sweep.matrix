@@ -1,0 +1,15 @@
+# sweep.matrix - main sweep (started Nov 23 night), run with 5 reps:
+#   sudo bash ~/week3/run_matrix.sh ~/week3/sweep.matrix 5
+# Background hogs N = 0 1 2 4 8 at 8 threads, constant (c) and 5 s on / 5 s off (v).
+# EEVDF also gets the thread counts needed for the per-phase best and the best fixed count.
+# label       | scheduler                    | slice   | variant | cells   (slice = EEVDF base_slice_ns; blank = default 2.8 ms)
+eevdf         | eevdf                        |         | none    | noomp:8:0:c noomp:8:1:c noomp:8:2:c noomp:8:4:c noomp:8:8:c noomp:7:2:c noomp:6:2:c noomp:4:4:c noomp:8:2:v noomp:7:2:v noomp:6:2:v noomp:8:4:v noomp:6:4:v noomp:4:4:v
+eevdf_s1      | eevdf                        | 1000000 | none    | noomp:8:0:c noomp:8:1:c noomp:8:2:c noomp:8:4:c noomp:8:8:c noomp:8:2:v noomp:8:4:v
+eevdf_s075    | eevdf                        | 750000  | none    | noomp:8:0:c noomp:8:1:c noomp:8:2:c noomp:8:4:c noomp:8:8:c noomp:8:2:v noomp:8:4:v
+eevdf_nice    | eevdf                        |         | nice20  | noomp:8:2:c noomp:8:4:c
+eevdf_idlebg  | eevdf                        |         | idlebg  | noomp:8:2:c noomp:8:4:c
+sx_none_s1    | sx -m none -s 1000           |         | none    | noomp:8:0:c noomp:8:1:c noomp:8:2:c noomp:8:4:c noomp:8:8:c noomp:8:2:v noomp:8:4:v
+sx_DT_s1      | sx -m DT -s 1000             |         | none    | noomp:8:0:c noomp:8:1:c noomp:8:2:c noomp:8:4:c noomp:8:8:c noomp:8:2:v noomp:8:4:v noomp:4:4:c
+sx_DT_s3      | sx -m DT -s 3000             |         | none    | noomp:8:0:c noomp:8:1:c noomp:8:2:c noomp:8:4:c noomp:8:8:c noomp:8:2:v noomp:8:4:v
+cosmos        | scx scx_cosmos               |         | none    | noomp:8:0:c noomp:8:1:c noomp:8:2:c noomp:8:4:c noomp:8:8:c noomp:8:2:v noomp:8:4:v
+layered       | scx scx_layered file:LAYERED |         | none    | noomp:8:0:c noomp:8:1:c noomp:8:2:c noomp:8:4:c noomp:8:8:c noomp:8:2:v noomp:8:4:v

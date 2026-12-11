@@ -1,0 +1,65 @@
+== date
+2026-11-24T17:09:58+00:00
+== kernel
+7.3.0-10-generic
+Ubuntu 7.3.0-10.10-generic 7.3.0
+== config
+CONFIG_BPF_JIT=y
+CONFIG_PREEMPT_LAZY=y
+CONFIG_PREEMPT_DYNAMIC=y
+CONFIG_SCHED_CLASS_EXT=y
+CONFIG_SCHED_CACHE=y
+CONFIG_HZ=1000
+CONFIG_UPROBES=y
+CONFIG_DEBUG_INFO_BTF=y
+== sched (base_slice_ns, preempt)
+2800000
+full (lazy) 
+== sched features
+PLACE_LAG PLACE_DEADLINE_INITIAL PLACE_REL_DEADLINE RUN_TO_PARITY PREEMPT_SHORT NO_NEXT_BUDDY PICK_BUDDY CACHE_HOT_BUDDY DELAY_DEQUEUE DELAY_ZERO NO_PARANOID_AVG WAKEUP_PREEMPTION HRTICK HRTICK_DL NONTASK_CAPACITY TTWU_QUEUE SIS_UTIL NO_WARN_DOUBLE_CLOCK NO_RT_PUSH_IPI NO_RT_RUNTIME_SHARE NO_LB_MIN ATTACH_AGE_LOAD WA_IDLE WA_WEIGHT WA_BIAS UTIL_EST NO_LATENCY_WARN NI_RANDOM NI_RATE 
+== sched_ext state
+disabled
+== cpu and memory
+CPU(s):                                  8
+Model name:                              AMD Ryzen 7 5800XT 8-Core Processor
+Thread(s) per core:                      1
+Core(s) per socket:                      8
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       540Mi        14Gi       1.4Mi       353Mi        14Gi
+== tools
+gcc (Ubuntu 15.3.0-4ubuntu1) 15.3.0
+Ubuntu clang version 22.1.8 (1ubuntu1)
+rustc 1.97.1 (8bab26f4f 2026-07-14) (built from a source tarball)
+bpftrace v0.25.0
+bpftool v7.8.0
+== repos
+/home/optimumpride/linux-7.3 11856057
+/home/optimumpride/scx 5d5ebf506
+/home/optimumpride/llama.cpp a4d4f2fd4
+== held packages
+linux-generic
+linux-headers-generic
+linux-image-generic
+== host (from ~/records/host.txt)
+ Windows build: 26H2
+   VMware Workstation: 26H1u1
+   VBS: Not enabled 
+   BIOS: SVM Enabled, XMP Disabled, ECO mode off
+   RAM: 2666 MT/s
+   Power plan: High performance
+   VM: 1 socket x 8 cores, 16 GB, vPMC ticked
+   vCPU affinity: 0x5555 on vmware-vmx from 3.7 on (tests before 3.7 ran unpinned) 
+3.7 host noise: as-is tg32 t8 = 7.11 +- 0.12; affinity 0x5555 = 7.50 +- 0.01; decision: PINNED, re-apply after every VM start (pin-vm.ps1); coreinfo: SMT siblings adjacent
+solo_rate (stress-ng --cpu 1 int64, 30s): run1=4231.14 run2=4275.94 bogo-ops/s real time
+Boot: possible_cpus=8 added Nov 11 (VMware advertised hotplug CPU slots; scx_bpfland needs nr_cpu_ids == present CPUs; dmesg now: 8 present plus 0 hotplug)
+Probe cost pinned (audit Nov 11): 2.39%; uprobe 2.25 us/hit; 790 barriers/token; tg32 t8 pinned 7.48 +- 0.03; solo_rate mean 4253; gcc is 15.3.0 (doc said 15.2)
+3.9A STREAM (8 threads, 80M elements): Copy 30614 MB/s, Triad 19480 MB/s. Bound used: DDR4-2666 dual-channel peak 42.7 GB/s; tg32 t8 7.5 tok/s x ~4.4 GB/token = ~33 GB/s = 77% of peak (Triad is not a valid bound for read-only weight streaming)
+Rule T: tg32(t6)/tg32(t8) = 1.036 -> HOLDS (>= 0.95)
+Rule P: pp512(t6)/pp512(t8) = 0.794 -> HOLDS (<= 0.85)
+Rule K on t8n2:    S1=591586970 us vs S0=2830129 us -> TICK first (S1 >= S0)
+Excess over idle:  dS1=559686483 us vs dS0=2786335 us -> TICK first
+pilot sentinel pp128: S0=40.61 S1=40.39 drift=-0.5% OK
+pilot sentinel tg16: S0=8.02 S1=8.03 drift=+0.0% OK
+Verify Nov 11: oracles confirmed live (TS ni=-20, B, IDL, slice write/restore); t8N2 reproduces (pp 30.0, tg 0.447); perf sched t8N2 run-queue wait p50 2.837 ms (base slice 2.8), 95% >= 1 ms, idle/fits p50 0.025 ms; hog CPU 1.86 vCPU = 1.16x fair. Noise: osnoise 0.8-2.4% per vCPU lost, max single 2.2 ms (mostly HW/host), steal 0, only sysstat-collect fired, no benchmark overlap.
+Nov 13 drift check (Windows): 19/19 PASS. VMware 26H1u1 = 26.0.1.25688693; Windows 26H2 build 26300.9818, no updates since Nov 11; vmx at E:\things from d\OS\OS Project\VirtualOS\scx-ubuntu.vmx
+Nov 13 Stage 6: scx_straggler commits 6ee1fb06 (copy of scx_simple) and 7116a00d (ggml_barrier uprobe, arrival counting, straggler report). Screenshot 16:33 UTC: enabled/straggler, printk from ops.running, arrivals 12640 = 8 x 1580 barriers (2 x 790). Under scx_straggler (scx_simple scheduling, 20 ms slices) t8/N2 pp128 = 20.29 vs EEVDF 30.1. Probe-only cost: 7.404 -> 7.310 tok/s = 1.28 pct, no-probe spread 7.23-7.62.

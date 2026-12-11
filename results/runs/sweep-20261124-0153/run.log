@@ -1,0 +1,551 @@
+run_matrix.sh  Tue Nov 24 01:53:13 UTC 2026  matrix /home/optimumpride/week3/sweep.matrix  reps 5  configs 10  -> /home/optimumpride/runs/sweep-20261124-0153
+timers paused: sysstat-collect.timer sysstat-summary.timer sysstat-rotate.timer motd-news.timer upki-fetch.timer dpkg-db-backup.timer systemd-tmpfiles-clean.timer e2scrub_all.timer xfs_scrub_all.timer fstrim.timer
+record: /home/optimumpride/records/record-20261124-0153.txt
+warm-up done
+runs to do: 340
+pp/tg = pp128=50.629 tg16=2.3717  bg_share=1.034
+      ^ 01:53:44 [1/340] r1_sx_DT_s3_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=57.734
+      ^ 01:55:46 [2/340] r1_eevdf_noomp_t8_n4_v rc=0 sched=ok
+pp/tg = pp128=32.567 tg16=1.4947  bg_share=1.045
+      ^ 01:56:27 [3/340] r1_sx_DT_s3_noomp_t8_n8_c rc=0 sched=ok
+pp/tg = pp128=40.432
+      ^ 01:58:57 [4/340] r1_eevdf_noomp_t4_n4_v rc=0 sched=ok
+pp/tg = pp128=23.900 tg16=0.5815  bg_share=1.060
+      ^ 01:59:59 [5/340] r1_eevdf_noomp_t8_n8_c rc=0 sched=ok
+pp/tg = pp128=73.810 tg16=7.6567
+      ^ 02:00:23 [6/340] r1_cosmos_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=41.210 tg16=1.0930  bg_share=1.113
+      ^ 02:01:06 [7/340] r1_eevdf_s1_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=48.887 tg16=2.0266  bg_share=1.025
+      ^ 02:01:41 [8/340] r1_cosmos_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=59.857
+      ^ 02:03:37 [9/340] r1_eevdf_noomp_t8_n2_v rc=0 sched=ok
+pp/tg = pp128=61.349
+      ^ 02:05:27 [10/340] r1_eevdf_s1_noomp_t8_n2_v rc=0 sched=ok
+pp/tg = pp128=62.079
+      ^ 02:07:16 [11/340] r1_cosmos_noomp_t8_n2_v rc=0 sched=ok
+pp/tg = pp128=73.496 tg16=7.6461
+      ^ 02:07:39 [12/340] r1_eevdf_s075_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=49.098
+      ^ 02:09:51 [13/340] r1_eevdf_noomp_t6_n4_v rc=0 sched=ok
+pp/tg = pp128=69.465 tg16=6.1882  bg_share=0.470
+      ^ 02:10:20 [14/340] r1_layered_noomp_t8_n1_c rc=0 sched=ok
+pp/tg = pp128=33.569 tg16=1.0855  bg_share=1.207
+      ^ 02:11:04 [15/340] r1_eevdf_s075_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=18.867 tg16=0.3087  bg_share=1.441
+      ^ 02:12:35 [16/340] r1_layered_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=57.052 tg16=7.8475  bg_share=1.002
+      ^ 02:13:02 [17/340] r1_eevdf_noomp_t6_n2_c rc=0 sched=ok
+pp/tg = pp128=60.106
+      ^ 02:14:55 [18/340] r1_eevdf_s075_noomp_t8_n4_v rc=0 sched=ok
+pp/tg = pp128=60.854
+      ^ 02:16:57 [19/340] r1_layered_noomp_t8_n4_v rc=0 sched=ok
+pp/tg = pp128=56.038
+      ^ 02:18:55 [20/340] r1_eevdf_noomp_t7_n2_v rc=0 sched=ok
+pp/tg = pp128=73.548 tg16=7.5749  bg_share=0.376
+      ^ 02:19:22 [21/340] r1_eevdf_idlebg_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=43.791 tg16=1.2717  bg_share=1.103
+      ^ 02:20:02 [22/340] r1_eevdf_s075_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=27.671 tg16=0.8917  bg_share=1.151
+      ^ 02:20:52 [23/340] r1_cosmos_noomp_t8_n8_c rc=0 sched=ok
+pp/tg = pp128=72.669 tg16=6.1191  bg_share=0.448
+      ^ 02:21:20 [24/340] r1_eevdf_nice_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=71.579 tg16=7.3718  bg_share=0.513
+      ^ 02:21:47 [25/340] r1_eevdf_nice_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=55.964 tg16=3.5639  bg_share=0.950
+      ^ 02:22:18 [26/340] r1_sx_none_s1_noomp_t8_n1_c rc=0 sched=ok
+pp/tg = pp128=73.779 tg16=7.4886
+      ^ 02:22:43 [27/340] r1_sx_none_s1_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=38.947 tg16=1.0664  bg_share=1.049
+      ^ 02:23:28 [28/340] r1_sx_none_s1_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=40.758 tg16=3.0230  bg_share=0.994
+      ^ 02:24:01 [29/340] r1_eevdf_noomp_t7_n2_c rc=0 sched=ok
+pp/tg = pp128=32.668 tg16=1.0367  bg_share=1.270
+      ^ 02:24:45 [30/340] r1_eevdf_s1_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=52.619 tg16=2.8198  bg_share=1.022
+      ^ 02:25:18 [31/340] r1_sx_DT_s1_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=60.037
+      ^ 02:27:14 [32/340] r1_sx_none_s1_noomp_t8_n4_v rc=0 sched=ok
+pp/tg = pp128=63.207 tg16=7.0466
+      ^ 02:27:39 [33/340] r1_sx_DT_s1_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=73.549 tg16=7.4343
+      ^ 02:28:03 [34/340] r1_sx_DT_s3_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=25.513 tg16=0.4399  bg_share=1.268
+      ^ 02:29:13 [35/340] r1_eevdf_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=43.582 tg16=2.1341  bg_share=1.071
+      ^ 02:29:48 [36/340] r1_sx_DT_s1_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=60.699
+      ^ 02:31:41 [37/340] r1_sx_DT_s3_noomp_t8_n4_v rc=0 sched=ok
+pp/tg = pp128=59.279 tg16=4.6246  bg_share=0.969
+      ^ 02:32:10 [38/340] r1_cosmos_noomp_t8_n1_c rc=0 sched=ok
+pp/tg = pp128=39.174 tg16=7.8888  bg_share=1.001
+      ^ 02:32:41 [39/340] r1_sx_DT_s1_noomp_t4_n4_c rc=0 sched=ok
+pp/tg = pp128=58.015
+      ^ 02:34:32 [40/340] r1_eevdf_noomp_t6_n2_v rc=0 sched=ok
+pp/tg = pp128=35.412 tg16=1.1735  bg_share=1.037
+      ^ 02:35:14 [41/340] r1_eevdf_noomp_t8_n1_c rc=0 sched=ok
+pp/tg = pp128=42.709 tg16=1.7827  bg_share=1.068
+      ^ 02:35:52 [42/340] r1_sx_DT_s3_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=2.5706 tg16=0.0290  bg_share=1.832
+      ^ 02:47:39 [43/340] r1_layered_noomp_t8_n8_c rc=0 sched=ok
+pp/tg = pp128=63.977
+      ^ 02:49:25 [44/340] r1_sx_DT_s1_noomp_t8_n2_v rc=0 sched=ok
+pp/tg = pp128=57.713 tg16=4.0201  bg_share=0.970
+      ^ 02:49:56 [45/340] r1_sx_DT_s1_noomp_t8_n1_c rc=0 sched=ok
+pp/tg = pp128=58.712 tg16=3.6160  bg_share=0.950
+      ^ 02:50:27 [46/340] r1_sx_DT_s3_noomp_t8_n1_c rc=0 sched=ok
+pp/tg = pp128=61.006
+      ^ 02:52:19 [47/340] r1_sx_DT_s1_noomp_t8_n4_v rc=0 sched=ok
+pp/tg = pp128=38.905 tg16=1.0587  bg_share=1.126
+      ^ 02:53:03 [48/340] r1_cosmos_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=73.738 tg16=7.5849  bg_share=0.454
+      ^ 02:53:30 [49/340] r1_eevdf_idlebg_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=59.861
+      ^ 02:55:26 [50/340] r1_cosmos_noomp_t8_n4_v rc=0 sched=ok
+pp/tg = pp128=63.824
+      ^ 02:57:12 [51/340] r1_sx_DT_s3_noomp_t8_n2_v rc=0 sched=ok
+pp/tg = pp128=73.915 tg16=7.6496
+      ^ 02:57:36 [52/340] r1_layered_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=60.258
+      ^ 02:59:30 [53/340] r1_eevdf_s1_noomp_t8_n4_v rc=0 sched=ok
+pp/tg = pp128=29.843 tg16=1.1168  bg_share=1.099
+      ^ 03:00:15 [54/340] r1_eevdf_s075_noomp_t8_n8_c rc=0 sched=ok
+pp/tg = pp128=28.129 tg16=0.6514  bg_share=1.059
+      ^ 03:01:13 [55/340] r1_sx_none_s1_noomp_t8_n8_c rc=0 sched=ok
+pp/tg = pp128=74.219 tg16=7.6401
+      ^ 03:01:36 [56/340] r1_eevdf_s1_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=39.815 tg16=8.0268  bg_share=1.002
+      ^ 03:02:05 [57/340] r1_eevdf_noomp_t4_n4_c rc=0 sched=ok
+pp/tg = pp128=47.039 tg16=1.5235  bg_share=1.005
+      ^ 03:02:44 [58/340] r1_sx_none_s1_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=33.531 tg16=1.8743  bg_share=1.057
+      ^ 03:03:23 [59/340] r1_sx_DT_s1_noomp_t8_n8_c rc=0 sched=ok
+pp/tg = pp128=74.124 tg16=7.6565
+      ^ 03:03:46 [60/340] r1_eevdf_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=30.330 tg16=0.7406  bg_share=1.043
+      ^ 03:04:39 [61/340] r1_eevdf_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=62.071
+      ^ 03:06:27 [62/340] r1_eevdf_s075_noomp_t8_n2_v rc=0 sched=ok
+pp/tg = pp128=37.994 tg16=0.7207  bg_share=1.181
+      ^ 03:07:20 [63/340] r1_layered_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=64.601
+      ^ 03:09:07 [64/340] r1_layered_noomp_t8_n2_v rc=0 sched=ok
+pp/tg = pp128=62.663
+      ^ 03:10:56 [65/340] r1_sx_none_s1_noomp_t8_n2_v rc=0 sched=ok
+pp/tg = pp128=48.110 tg16=2.0866  bg_share=1.026
+      ^ 03:11:30 [66/340] r1_eevdf_s075_noomp_t8_n1_c rc=0 sched=ok
+pp/tg = pp128=28.911 tg16=0.7268  bg_share=1.066
+      ^ 03:12:23 [67/340] r1_eevdf_s1_noomp_t8_n8_c rc=0 sched=ok
+pp/tg = pp128=47.961 tg16=1.8016  bg_share=1.029
+      ^ 03:12:59 [68/340] r1_eevdf_s1_noomp_t8_n1_c rc=0 sched=ok
+pp/tg = pp128=43.078 tg16=1.8152  bg_share=1.068
+      ^ 03:13:36 [69/340] r2_sx_DT_s3_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=57.255
+      ^ 03:15:38 [70/340] r2_eevdf_noomp_t8_n4_v rc=0 sched=ok
+pp/tg = pp128=63.641
+      ^ 03:17:24 [71/340] r2_sx_DT_s3_noomp_t8_n2_v rc=0 sched=ok
+pp/tg = pp128=40.278
+      ^ 03:19:55 [72/340] r2_eevdf_noomp_t4_n4_v rc=0 sched=ok
+pp/tg = pp128=23.814 tg16=0.5739  bg_share=1.059
+      ^ 03:20:57 [73/340] r2_eevdf_noomp_t8_n8_c rc=0 sched=ok
+pp/tg = pp128=59.571 tg16=4.5980  bg_share=0.970
+      ^ 03:21:27 [74/340] r2_cosmos_noomp_t8_n1_c rc=0 sched=ok
+pp/tg = pp128=41.939 tg16=1.0961  bg_share=1.114
+      ^ 03:22:09 [75/340] r2_eevdf_s1_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=38.197 tg16=1.0440  bg_share=1.132
+      ^ 03:22:53 [76/340] r2_cosmos_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=59.883
+      ^ 03:24:48 [77/340] r2_eevdf_noomp_t8_n2_v rc=0 sched=ok
+pp/tg = pp128=61.484
+      ^ 03:26:38 [78/340] r2_eevdf_s1_noomp_t8_n2_v rc=0 sched=ok
+pp/tg = pp128=59.926
+      ^ 03:28:34 [79/340] r2_cosmos_noomp_t8_n4_v rc=0 sched=ok
+pp/tg = pp128=73.936 tg16=7.6565
+      ^ 03:28:57 [80/340] r2_eevdf_s075_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=48.888
+      ^ 03:31:09 [81/340] r2_eevdf_noomp_t6_n4_v rc=0 sched=ok
+pp/tg = pp128=37.614 tg16=0.8085  bg_share=1.179
+      ^ 03:31:59 [82/340] r2_layered_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=33.730 tg16=1.1051  bg_share=1.215
+      ^ 03:32:43 [83/340] r2_eevdf_s075_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=2.5404 tg16=0.0290  bg_share=1.832
+      ^ 03:44:30 [84/340] r2_layered_noomp_t8_n8_c rc=0 sched=ok
+pp/tg = pp128=57.476 tg16=7.8516  bg_share=1.002
+      ^ 03:44:58 [85/340] r2_eevdf_noomp_t6_n2_c rc=0 sched=ok
+pp/tg = pp128=60.165
+      ^ 03:46:51 [86/340] r2_eevdf_s075_noomp_t8_n4_v rc=0 sched=ok
+pp/tg = pp128=29.363 tg16=0.7945  bg_share=1.070
+      ^ 03:47:42 [87/340] r2_eevdf_s1_noomp_t8_n8_c rc=0 sched=ok
+pp/tg = pp128=59.680
+      ^ 03:49:36 [88/340] r2_eevdf_s1_noomp_t8_n4_v rc=0 sched=ok
+pp/tg = pp128=73.453 tg16=7.5999  bg_share=0.383
+      ^ 03:50:03 [89/340] r2_eevdf_idlebg_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=73.947 tg16=7.6505
+      ^ 03:50:26 [90/340] r2_eevdf_s1_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=27.595 tg16=0.8838  bg_share=1.155
+      ^ 03:51:17 [91/340] r2_cosmos_noomp_t8_n8_c rc=0 sched=ok
+pp/tg = pp128=72.199 tg16=7.4979  bg_share=0.432
+      ^ 03:51:44 [92/340] r2_eevdf_nice_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=56.162
+      ^ 03:53:42 [93/340] r2_eevdf_noomp_t7_n2_v rc=0 sched=ok
+pp/tg = pp128=56.133 tg16=3.5275  bg_share=0.949
+      ^ 03:54:14 [94/340] r2_sx_none_s1_noomp_t8_n1_c rc=0 sched=ok
+pp/tg = pp128=71.699 tg16=7.4407
+      ^ 03:54:38 [95/340] r2_sx_none_s1_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=27.723 tg16=0.6525  bg_share=1.059
+      ^ 03:55:36 [96/340] r2_sx_none_s1_noomp_t8_n8_c rc=0 sched=ok
+pp/tg = pp128=73.884 tg16=7.6526
+      ^ 03:56:00 [97/340] r2_cosmos_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=39.342 tg16=1.0596  bg_share=1.048
+      ^ 03:56:45 [98/340] r2_sx_none_s1_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=44.290 tg16=2.0717  bg_share=1.071
+      ^ 03:57:21 [99/340] r2_sx_DT_s1_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=59.697
+      ^ 03:59:16 [100/340] r2_sx_none_s1_noomp_t8_n4_v rc=0 sched=ok
+pp/tg = pp128=72.685 tg16=7.2972
+      ^ 03:59:41 [101/340] r2_sx_DT_s1_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=58.328 tg16=3.4564  bg_share=0.954
+      ^ 04:00:12 [102/340] r2_sx_DT_s3_noomp_t8_n1_c rc=0 sched=ok
+pp/tg = pp128=68.603 tg16=5.8654  bg_share=0.466
+      ^ 04:00:41 [103/340] r2_layered_noomp_t8_n1_c rc=0 sched=ok
+pp/tg = pp128=37.538 tg16=1.0821  bg_share=1.040
+      ^ 04:01:23 [104/340] r2_eevdf_noomp_t8_n1_c rc=0 sched=ok
+pp/tg = pp128=43.552 tg16=1.2590  bg_share=1.129
+      ^ 04:02:03 [105/340] r2_eevdf_s075_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=35.900 tg16=1.8760  bg_share=1.041
+      ^ 04:02:40 [106/340] r2_eevdf_noomp_t7_n2_c rc=0 sched=ok
+pp/tg = pp128=38.550 tg16=7.8040  bg_share=0.999
+      ^ 04:03:11 [107/340] r2_sx_DT_s1_noomp_t4_n4_c rc=0 sched=ok
+pp/tg = pp128=57.918
+      ^ 04:05:02 [108/340] r2_eevdf_noomp_t6_n2_v rc=0 sched=ok
+pp/tg = pp128=39.320 tg16=0.9566  bg_share=1.113
+      ^ 04:05:47 [109/340] r2_eevdf_s1_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=73.556 tg16=7.5355
+      ^ 04:06:10 [110/340] r2_eevdf_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=63.496
+      ^ 04:08:00 [111/340] r2_layered_noomp_t8_n2_v rc=0 sched=ok
+pp/tg = pp128=64.105
+      ^ 04:09:45 [112/340] r2_sx_DT_s1_noomp_t8_n2_v rc=0 sched=ok
+pp/tg = pp128=58.337 tg16=3.9469  bg_share=0.968
+      ^ 04:10:16 [113/340] r2_sx_DT_s1_noomp_t8_n1_c rc=0 sched=ok
+pp/tg = pp128=50.617 tg16=2.2992  bg_share=1.035
+      ^ 04:10:50 [114/340] r2_sx_DT_s3_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=29.984 tg16=0.8494  bg_share=1.077
+      ^ 04:11:40 [115/340] r2_eevdf_s075_noomp_t8_n8_c rc=0 sched=ok
+pp/tg = pp128=39.721 tg16=8.0155  bg_share=1.001
+      ^ 04:12:09 [116/340] r2_eevdf_noomp_t4_n4_c rc=0 sched=ok
+pp/tg = pp128=73.815 tg16=7.5857  bg_share=0.455
+      ^ 04:12:35 [117/340] r2_eevdf_idlebg_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=73.177 tg16=7.6517
+      ^ 04:13:00 [118/340] r2_layered_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=30.389 tg16=0.4451  bg_share=1.110
+      ^ 04:14:07 [119/340] r2_eevdf_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=61.458
+      ^ 04:15:58 [120/340] r2_sx_DT_s1_noomp_t8_n4_v rc=0 sched=ok
+pp/tg = pp128=52.397 tg16=2.6917  bg_share=1.024
+      ^ 04:16:31 [121/340] r2_sx_DT_s1_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=48.320 tg16=2.2313  bg_share=1.024
+      ^ 04:17:05 [122/340] r2_eevdf_s075_noomp_t8_n1_c rc=0 sched=ok
+pp/tg = pp128=73.991 tg16=7.2321
+      ^ 04:17:29 [123/340] r2_sx_DT_s3_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=45.822 tg16=1.6660  bg_share=1.051
+      ^ 04:18:05 [124/340] r2_eevdf_s1_noomp_t8_n1_c rc=0 sched=ok
+pp/tg = pp128=46.666 tg16=1.7553  bg_share=1.035
+      ^ 04:18:42 [125/340] r2_cosmos_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=25.697 tg16=0.4392  bg_share=1.168
+      ^ 04:19:51 [126/340] r2_eevdf_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=47.124 tg16=1.5570  bg_share=1.007
+      ^ 04:20:29 [127/340] r2_sx_none_s1_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=61.830
+      ^ 04:22:18 [128/340] r2_eevdf_s075_noomp_t8_n2_v rc=0 sched=ok
+pp/tg = pp128=32.364 tg16=1.4535  bg_share=1.047
+      ^ 04:23:00 [129/340] r2_sx_DT_s3_noomp_t8_n8_c rc=0 sched=ok
+pp/tg = pp128=62.973
+      ^ 04:24:48 [130/340] r2_cosmos_noomp_t8_n2_v rc=0 sched=ok
+pp/tg = pp128=21.080 tg16=0.3096  bg_share=1.444
+      ^ 04:26:19 [131/340] r2_layered_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=71.040 tg16=7.3151  bg_share=0.523
+      ^ 04:26:47 [132/340] r2_eevdf_nice_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=62.392
+      ^ 04:28:36 [133/340] r2_sx_none_s1_noomp_t8_n2_v rc=0 sched=ok
+pp/tg = pp128=33.522 tg16=1.9598  bg_share=1.057
+      ^ 04:29:15 [134/340] r2_sx_DT_s1_noomp_t8_n8_c rc=0 sched=ok
+pp/tg = pp128=61.064
+      ^ 04:31:14 [135/340] r2_layered_noomp_t8_n4_v rc=0 sched=ok
+pp/tg = pp128=60.181
+      ^ 04:33:07 [136/340] r2_sx_DT_s3_noomp_t8_n4_v rc=0 sched=ok
+pp/tg = pp128=32.433 tg16=1.4994  bg_share=1.043
+      ^ 04:33:49 [137/340] r3_sx_DT_s3_noomp_t8_n8_c rc=0 sched=ok
+pp/tg = pp128=57.018
+      ^ 04:35:51 [138/340] r3_eevdf_noomp_t8_n4_v rc=0 sched=ok
+pp/tg = pp128=60.573
+      ^ 04:37:43 [139/340] r3_sx_DT_s3_noomp_t8_n4_v rc=0 sched=ok
+pp/tg = pp128=40.210
+      ^ 04:40:15 [140/340] r3_eevdf_noomp_t4_n4_v rc=0 sched=ok
+pp/tg = pp128=23.301 tg16=0.4148  bg_share=1.043
+      ^ 04:41:28 [141/340] r3_eevdf_noomp_t8_n8_c rc=0 sched=ok
+pp/tg = pp128=48.578 tg16=2.0096  bg_share=1.024
+      ^ 04:42:03 [142/340] r3_cosmos_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=41.224 tg16=1.0921  bg_share=1.120
+      ^ 04:42:46 [143/340] r3_eevdf_s1_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=27.615 tg16=0.9776  bg_share=1.154
+      ^ 04:43:34 [144/340] r3_cosmos_noomp_t8_n8_c rc=0 sched=ok
+pp/tg = pp128=59.887
+      ^ 04:45:30 [145/340] r3_eevdf_noomp_t8_n2_v rc=0 sched=ok
+pp/tg = pp128=61.393
+      ^ 04:47:20 [146/340] r3_eevdf_s1_noomp_t8_n2_v rc=0 sched=ok
+pp/tg = pp128=73.918 tg16=7.5735
+      ^ 04:47:44 [147/340] r3_layered_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=73.515 tg16=7.6137
+      ^ 04:48:07 [148/340] r3_eevdf_s075_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=48.928
+      ^ 04:50:20 [149/340] r3_eevdf_noomp_t6_n4_v rc=0 sched=ok
+pp/tg = pp128=21.042 tg16=0.3087  bg_share=1.443
+      ^ 04:51:50 [150/340] r3_layered_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=33.437 tg16=1.1536  bg_share=1.283
+      ^ 04:52:33 [151/340] r3_eevdf_s075_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=63.560
+      ^ 04:54:23 [152/340] r3_layered_noomp_t8_n2_v rc=0 sched=ok
+pp/tg = pp128=56.542 tg16=7.8397  bg_share=1.001
+      ^ 04:54:50 [153/340] r3_eevdf_noomp_t6_n2_c rc=0 sched=ok
+pp/tg = pp128=60.321
+      ^ 04:56:43 [154/340] r3_eevdf_s075_noomp_t8_n4_v rc=0 sched=ok
+pp/tg = pp128=56.415
+      ^ 04:58:40 [155/340] r3_eevdf_noomp_t7_n2_v rc=0 sched=ok
+pp/tg = pp128=60.164
+      ^ 05:00:34 [156/340] r3_eevdf_s1_noomp_t8_n4_v rc=0 sched=ok
+pp/tg = pp128=73.544 tg16=7.6346  bg_share=0.381
+      ^ 05:01:00 [157/340] r3_eevdf_idlebg_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=28.492 tg16=1.1403  bg_share=1.098
+      ^ 05:01:46 [158/340] r3_eevdf_s075_noomp_t8_n8_c rc=0 sched=ok
+pp/tg = pp128=39.007 tg16=8.0374  bg_share=1.001
+      ^ 05:02:15 [159/340] r3_eevdf_noomp_t4_n4_c rc=0 sched=ok
+pp/tg = pp128=72.526 tg16=7.4911  bg_share=0.448
+      ^ 05:02:42 [160/340] r3_eevdf_nice_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=72.896 tg16=7.5514  bg_share=0.452
+      ^ 05:03:08 [161/340] r3_eevdf_idlebg_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=56.645 tg16=3.4654  bg_share=0.952
+      ^ 05:03:40 [162/340] r3_sx_none_s1_noomp_t8_n1_c rc=0 sched=ok
+pp/tg = pp128=74.090 tg16=7.3267
+      ^ 05:04:04 [163/340] r3_sx_none_s1_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=62.359
+      ^ 05:05:54 [164/340] r3_sx_none_s1_noomp_t8_n2_v rc=0 sched=ok
+pp/tg = pp128=74.140 tg16=7.6433
+      ^ 05:06:18 [165/340] r3_cosmos_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=38.903 tg16=1.0558  bg_share=1.049
+      ^ 05:07:03 [166/340] r3_sx_none_s1_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=33.572 tg16=1.8757  bg_share=1.054
+      ^ 05:07:42 [167/340] r3_sx_DT_s1_noomp_t8_n8_c rc=0 sched=ok
+pp/tg = pp128=59.842
+      ^ 05:09:38 [168/340] r3_sx_none_s1_noomp_t8_n4_v rc=0 sched=ok
+pp/tg = pp128=73.526 tg16=7.4391
+      ^ 05:10:02 [169/340] r3_sx_DT_s1_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=50.982 tg16=2.2647  bg_share=1.036
+      ^ 05:10:37 [170/340] r3_sx_DT_s3_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=73.447 tg16=6.2420  bg_share=0.440
+      ^ 05:11:05 [171/340] r3_layered_noomp_t8_n1_c rc=0 sched=ok
+pp/tg = pp128=44.326 tg16=2.0854  bg_share=1.071
+      ^ 05:11:41 [172/340] r3_sx_DT_s1_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=59.401 tg16=4.6690  bg_share=0.968
+      ^ 05:12:11 [173/340] r3_cosmos_noomp_t8_n1_c rc=0 sched=ok
+pp/tg = pp128=27.888 tg16=0.6525  bg_share=1.058
+      ^ 05:13:09 [174/340] r3_sx_none_s1_noomp_t8_n8_c rc=0 sched=ok
+pp/tg = pp128=39.381 tg16=7.8859  bg_share=1.001
+      ^ 05:13:39 [175/340] r3_sx_DT_s1_noomp_t4_n4_c rc=0 sched=ok
+pp/tg = pp128=57.678
+      ^ 05:15:31 [176/340] r3_eevdf_noomp_t6_n2_v rc=0 sched=ok
+pp/tg = pp128=43.338 tg16=1.2434  bg_share=1.134
+      ^ 05:16:11 [177/340] r3_eevdf_s075_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=43.002 tg16=1.8368  bg_share=1.069
+      ^ 05:16:48 [178/340] r3_sx_DT_s3_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=61.207
+      ^ 05:18:48 [179/340] r3_layered_noomp_t8_n4_v rc=0 sched=ok
+pp/tg = pp128=64.125
+      ^ 05:20:34 [180/340] r3_sx_DT_s1_noomp_t8_n2_v rc=0 sched=ok
+pp/tg = pp128=57.972 tg16=3.9434  bg_share=0.977
+      ^ 05:21:04 [181/340] r3_sx_DT_s1_noomp_t8_n1_c rc=0 sched=ok
+pp/tg = pp128=51.446 tg16=2.7491  bg_share=1.026
+      ^ 05:21:38 [182/340] r3_sx_DT_s1_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=58.071 tg16=3.3536  bg_share=0.954
+      ^ 05:22:09 [183/340] r3_sx_DT_s3_noomp_t8_n1_c rc=0 sched=ok
+pp/tg = pp128=38.318 tg16=1.0571  bg_share=1.128
+      ^ 05:22:54 [184/340] r3_cosmos_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=72.983 tg16=7.6433
+      ^ 05:23:17 [185/340] r3_eevdf_s1_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=46.818 tg16=1.5568  bg_share=1.006
+      ^ 05:23:55 [186/340] r3_sx_none_s1_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=63.560
+      ^ 05:25:42 [187/340] r3_sx_DT_s3_noomp_t8_n2_v rc=0 sched=ok
+pp/tg = pp128=62.471
+      ^ 05:27:30 [188/340] r3_eevdf_s075_noomp_t8_n2_v rc=0 sched=ok
+pp/tg = pp128=60.645
+      ^ 05:29:22 [189/340] r3_sx_DT_s1_noomp_t8_n4_v rc=0 sched=ok
+pp/tg = pp128=62.634
+      ^ 05:31:10 [190/340] r3_cosmos_noomp_t8_n2_v rc=0 sched=ok
+pp/tg = pp128=70.460 tg16=7.3699
+      ^ 05:31:35 [191/340] r3_sx_DT_s3_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=2.3552 tg16=0.0289  bg_share=1.857
+      ^ 05:43:35 [192/340] r3_layered_noomp_t8_n8_c rc=0 sched=ok
+pp/tg = pp128=38.111 tg16=1.8962  bg_share=1.025
+      ^ 05:44:11 [193/340] r3_eevdf_noomp_t7_n2_c rc=0 sched=ok
+pp/tg = pp128=25.687 tg16=0.4393  bg_share=1.179
+      ^ 05:45:21 [194/340] r3_eevdf_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=37.489 tg16=1.4076  bg_share=1.013
+      ^ 05:46:00 [195/340] r3_eevdf_noomp_t8_n1_c rc=0 sched=ok
+pp/tg = pp128=59.669
+      ^ 05:47:56 [196/340] r3_cosmos_noomp_t8_n4_v rc=0 sched=ok
+pp/tg = pp128=74.099 tg16=7.6420
+      ^ 05:48:19 [197/340] r3_eevdf_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=30.504 tg16=0.5288  bg_share=1.084
+      ^ 05:49:20 [198/340] r3_eevdf_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=33.074 tg16=0.9344  bg_share=1.194
+      ^ 05:50:07 [199/340] r3_eevdf_s1_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=45.913 tg16=2.0371  bg_share=1.023
+      ^ 05:50:41 [200/340] r3_eevdf_s1_noomp_t8_n1_c rc=0 sched=ok
+pp/tg = pp128=49.148 tg16=1.8278  bg_share=1.044
+      ^ 05:51:16 [201/340] r3_eevdf_s075_noomp_t8_n1_c rc=0 sched=ok
+pp/tg = pp128=38.177 tg16=0.7192  bg_share=1.177
+      ^ 05:52:08 [202/340] r3_layered_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=71.705 tg16=7.3423  bg_share=0.505
+      ^ 05:52:35 [203/340] r3_eevdf_nice_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=29.465 tg16=0.7240  bg_share=1.074
+      ^ 05:53:29 [204/340] r3_eevdf_s1_noomp_t8_n8_c rc=0 sched=ok
+pp/tg = pp128=62.964
+      ^ 05:55:16 [205/340] r4_sx_DT_s3_noomp_t8_n2_v rc=0 sched=ok
+pp/tg = pp128=57.953
+      ^ 05:57:17 [206/340] r4_eevdf_noomp_t8_n4_v rc=0 sched=ok
+pp/tg = pp128=73.686 tg16=7.6652
+      ^ 05:57:42 [207/340] r4_cosmos_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=40.283
+      ^ 06:00:13 [208/340] r4_eevdf_noomp_t4_n4_v rc=0 sched=ok
+pp/tg = pp128=23.631 tg16=0.4123  bg_share=1.046
+      ^ 06:01:26 [209/340] r4_eevdf_noomp_t8_n8_c rc=0 sched=ok
+pp/tg = pp128=38.129 tg16=1.0412  bg_share=1.129
+      ^ 06:02:11 [210/340] r4_cosmos_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=41.371 tg16=1.0954  bg_share=1.121
+      ^ 06:02:53 [211/340] r4_eevdf_s1_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=63.190
+      ^ 06:04:41 [212/340] r4_cosmos_noomp_t8_n2_v rc=0 sched=ok
+pp/tg = pp128=59.416
+      ^ 06:06:37 [213/340] r4_eevdf_noomp_t8_n2_v rc=0 sched=ok
+pp/tg = pp128=61.644
+      ^ 06:08:27 [214/340] r4_eevdf_s1_noomp_t8_n2_v rc=0 sched=ok
+pp/tg = pp128=67.877 tg16=5.9514  bg_share=0.514
+      ^ 06:08:55 [215/340] r4_layered_noomp_t8_n1_c rc=0 sched=ok
+pp/tg = pp128=73.945 tg16=7.6487
+      ^ 06:09:18 [216/340] r4_eevdf_s075_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=48.743
+      ^ 06:11:32 [217/340] r4_eevdf_noomp_t6_n4_v rc=0 sched=ok
+pp/tg = pp128=2.5453 tg16=0.0289  bg_share=1.832
+      ^ 06:23:22 [218/340] r4_layered_noomp_t8_n8_c rc=0 sched=ok
+pp/tg = pp128=33.578 tg16=1.0891  bg_share=1.224
+      ^ 06:24:06 [219/340] r4_eevdf_s075_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=60.020
+      ^ 06:26:08 [220/340] r4_layered_noomp_t8_n4_v rc=0 sched=ok
+pp/tg = pp128=57.209 tg16=7.8521  bg_share=1.002
+      ^ 06:26:35 [221/340] r4_eevdf_noomp_t6_n2_c rc=0 sched=ok
+pp/tg = pp128=59.863
+      ^ 06:28:29 [222/340] r4_eevdf_s075_noomp_t8_n4_v rc=0 sched=ok
+pp/tg = pp128=60.127
+      ^ 06:30:23 [223/340] r4_eevdf_s1_noomp_t8_n4_v rc=0 sched=ok
+pp/tg = pp128=28.701 tg16=0.7294  bg_share=1.071
+      ^ 06:31:16 [224/340] r4_eevdf_s1_noomp_t8_n8_c rc=0 sched=ok
+pp/tg = pp128=73.302 tg16=7.6220  bg_share=0.387
+      ^ 06:31:43 [225/340] r4_eevdf_idlebg_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=62.033
+      ^ 06:33:31 [226/340] r4_eevdf_s075_noomp_t8_n2_v rc=0 sched=ok
+pp/tg = pp128=27.491 tg16=0.9336  bg_share=1.153
+      ^ 06:34:21 [227/340] r4_cosmos_noomp_t8_n8_c rc=0 sched=ok
+pp/tg = pp128=72.559 tg16=7.4668  bg_share=0.433
+      ^ 06:34:48 [228/340] r4_eevdf_nice_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=74.036 tg16=7.4078
+      ^ 06:35:13 [229/340] r4_sx_none_s1_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=56.356 tg16=3.5010  bg_share=0.952
+      ^ 06:35:44 [230/340] r4_sx_none_s1_noomp_t8_n1_c rc=0 sched=ok
+pp/tg = pp128=73.749 tg16=7.6457
+      ^ 06:36:08 [231/340] r4_eevdf_s1_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=60.044
+      ^ 06:38:03 [232/340] r4_sx_none_s1_noomp_t8_n4_v rc=0 sched=ok
+pp/tg = pp128=30.591 tg16=0.4440  bg_share=1.098
+      ^ 06:39:10 [233/340] r4_eevdf_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=38.284 tg16=1.0609  bg_share=1.048
+      ^ 06:39:54 [234/340] r4_sx_none_s1_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=63.957
+      ^ 06:41:40 [235/340] r4_sx_DT_s1_noomp_t8_n2_v rc=0 sched=ok
+pp/tg = pp128=33.029 tg16=0.9459  bg_share=1.199
+      ^ 06:42:26 [236/340] r4_eevdf_s1_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=73.885 tg16=7.4672
+      ^ 06:42:51 [237/340] r4_sx_DT_s1_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=43.186 tg16=1.8110  bg_share=1.068
+      ^ 06:43:28 [238/340] r4_sx_DT_s3_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=57.734
+      ^ 06:45:20 [239/340] r4_eevdf_noomp_t6_n2_v rc=0 sched=ok
+pp/tg = pp128=43.989 tg16=2.1128  bg_share=1.072
+      ^ 06:45:55 [240/340] r4_sx_DT_s1_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=48.265 tg16=1.7463  bg_share=1.040
+      ^ 06:46:32 [241/340] r4_cosmos_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=59.063 tg16=4.6875  bg_share=0.968
+      ^ 06:47:01 [242/340] r4_cosmos_noomp_t8_n1_c rc=0 sched=ok
+pp/tg = pp128=39.029 tg16=7.8636  bg_share=1.001
+      ^ 06:47:32 [243/340] r4_sx_DT_s1_noomp_t4_n4_c rc=0 sched=ok
+pp/tg = pp128=47.515 tg16=1.5142  bg_share=1.006
+      ^ 06:48:10 [244/340] r4_sx_none_s1_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=43.217 tg16=1.2535  bg_share=1.118
+      ^ 06:48:50 [245/340] r4_eevdf_s075_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=29.841 tg16=0.8538  bg_share=1.075
+      ^ 06:49:40 [246/340] r4_eevdf_s075_noomp_t8_n8_c rc=0 sched=ok
+pp/tg = pp128=70.841 tg16=7.3271  bg_share=0.492
+      ^ 06:50:07 [247/340] r4_eevdf_nice_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=61.521
+      ^ 06:51:58 [248/340] r4_sx_DT_s1_noomp_t8_n4_v rc=0 sched=ok
+pp/tg = pp128=58.481 tg16=3.9631  bg_share=0.967
+      ^ 06:52:28 [249/340] r4_sx_DT_s1_noomp_t8_n1_c rc=0 sched=ok
+pp/tg = pp128=32.356 tg16=1.4909  bg_share=1.044
+      ^ 06:53:10 [250/340] r4_sx_DT_s3_noomp_t8_n8_c rc=0 sched=ok
+pp/tg = pp128=58.067 tg16=3.5773  bg_share=0.951
+      ^ 06:53:42 [251/340] r4_sx_DT_s3_noomp_t8_n1_c rc=0 sched=ok
+pp/tg = pp128=39.144 tg16=2.2098  bg_share=1.027
+      ^ 06:54:17 [252/340] r4_eevdf_noomp_t7_n2_c rc=0 sched=ok
+pp/tg = pp128=73.452 tg16=7.4534  bg_share=0.454
+      ^ 06:54:43 [253/340] r4_eevdf_idlebg_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=37.846 tg16=0.7653  bg_share=1.178
+      ^ 06:55:35 [254/340] r4_layered_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=73.095 tg16=7.5639
+      ^ 06:55:58 [255/340] r4_eevdf_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=73.337 tg16=7.6384
+      ^ 06:56:22 [256/340] r4_layered_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=51.994 tg16=2.7048  bg_share=1.023
+      ^ 06:56:56 [257/340] r4_sx_DT_s1_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=59.968
+      ^ 06:58:52 [258/340] r4_cosmos_noomp_t8_n4_v rc=0 sched=ok
+pp/tg = pp128=72.744 tg16=7.4334
+      ^ 06:59:16 [259/340] r4_sx_DT_s3_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=25.398 tg16=0.4427  bg_share=0.996
+      ^ 07:00:25 [260/340] r4_eevdf_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=28.162 tg16=0.6572  bg_share=1.058
+      ^ 07:01:23 [261/340] r4_sx_none_s1_noomp_t8_n8_c rc=0 sched=ok
+pp/tg = pp128=62.268
+      ^ 07:03:12 [262/340] r4_sx_none_s1_noomp_t8_n2_v rc=0 sched=ok
+pp/tg = pp128=36.141 tg16=1.1818  bg_share=1.028
+      ^ 07:03:54 [263/340] r4_eevdf_noomp_t8_n1_c rc=0 sched=ok
+pp/tg = pp128=60.850
+      ^ 07:05:47 [264/340] r4_sx_DT_s3_noomp_t8_n4_v rc=0 sched=ok
+pp/tg = pp128=33.465 tg16=1.8581  bg_share=1.055
+      ^ 07:06:26 [265/340] r4_sx_DT_s1_noomp_t8_n8_c rc=0 sched=ok
+pp/tg = pp128=39.252 tg16=8.0184  bg_share=1.001
+      ^ 07:06:55 [266/340] r4_eevdf_noomp_t4_n4_c rc=0 sched=ok
+pp/tg = pp128=63.180
+      ^ 07:08:45 [267/340] r4_layered_noomp_t8_n2_v rc=0 sched=ok
+pp/tg = pp128=47.165 tg16=1.9122  bg_share=1.032
+      ^ 07:09:20 [268/340] r4_eevdf_s075_noomp_t8_n1_c rc=0 sched=ok
+pp/tg = pp128=56.135
+      ^ 07:11:19 [269/340] r4_eevdf_noomp_t7_n2_v rc=0 sched=ok
+pp/tg = pp128=50.393 tg16=2.2488  bg_share=1.036
+      ^ 07:11:54 [270/340] r4_sx_DT_s3_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=46.580 tg16=1.9719  bg_share=1.026
+      ^ 07:12:28 [271/340] r4_eevdf_s1_noomp_t8_n1_c rc=0 sched=ok
+pp/tg = pp128=20.870 tg16=0.3077  bg_share=1.442
+      ^ 07:13:58 [272/340] r4_layered_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=61.045
+      ^ 07:15:50 [273/340] r5_sx_DT_s3_noomp_t8_n4_v rc=0 sched=ok

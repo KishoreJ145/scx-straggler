@@ -1,0 +1,154 @@
+run_matrix.sh  Sun Nov 29 22:36:46 UTC 2026  matrix /tmp/skew.3w29De/skewon.matrix  reps 5  configs 4  model Qwen2.5-7B-Instruct-Q4_K_M.gguf  vreps 40  -> /home/optimumpride/runs/skewon-20261129-2236
+timers paused: sysstat-collect.timer sysstat-summary.timer sysstat-rotate.timer motd-news.timer upki-fetch.timer dpkg-db-backup.timer systemd-tmpfiles-clean.timer e2scrub_all.timer xfs_scrub_all.timer fstrim.timer
+record: /home/optimumpride/records/record-20261129-2236.txt
+VM up 104s: waiting 796s (fresh-boot rule)
+warm-up done
+runs to do: 45
+pp/tg = pp128=72.064 tg16=7.4794
+      ^ 22:50:22 [1/45] r1_sx_DT_s1_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=46.097 tg16=3.1126  bg_share=1.062
+      ^ 22:50:55 [2/45] r1_sx_DT_s1_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=55.037 tg16=3.8489  bg_share=1.043
+      ^ 22:51:25 [3/45] r1_sx_DT_s1_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=73.411 tg16=7.6122
+      ^ 22:51:48 [4/45] r1_eevdf_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=49.435 tg16=2.0721  bg_share=1.036
+      ^ 22:52:23 [5/45] r1_sx_none_s1_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=29.875 tg16=0.4432  bg_share=1.111
+      ^ 22:53:30 [6/45] r1_eevdf_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=40.944 tg16=1.1026  bg_share=1.123
+      ^ 22:54:12 [7/45] r1_eevdf_s1_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=34.608 tg16=2.7322  bg_share=1.060
+      ^ 22:54:48 [8/45] r1_sx_DT_s1_noomp_t8_n8_c rc=0 sched=ok
+pp/tg = pp128=64.552
+      ^ 22:56:32 [9/45] r1_sx_DT_s1_noomp_t8_n2_v rc=0 sched=ok
+pp/tg = pp128=55.314 tg16=3.8834  bg_share=1.043
+      ^ 22:57:02 [10/45] r2_sx_DT_s1_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=46.046 tg16=3.0869  bg_share=1.059
+      ^ 22:57:35 [11/45] r2_sx_DT_s1_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=72.586 tg16=7.6725
+      ^ 22:57:58 [12/45] r2_eevdf_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=72.864 tg16=7.4759
+      ^ 22:58:22 [13/45] r2_sx_DT_s1_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=49.305 tg16=2.0361  bg_share=1.036
+      ^ 22:58:57 [14/45] r2_sx_none_s1_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=34.809 tg16=2.7565  bg_share=1.052
+      ^ 22:59:33 [15/45] r2_sx_DT_s1_noomp_t8_n8_c rc=0 sched=ok
+pp/tg = pp128=30.708 tg16=0.4437  bg_share=1.093
+      ^ 23:00:40 [16/45] r2_eevdf_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=41.399 tg16=1.1026  bg_share=1.096
+      ^ 23:01:22 [17/45] r2_eevdf_s1_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=65.009
+      ^ 23:03:05 [18/45] r2_sx_DT_s1_noomp_t8_n2_v rc=0 sched=ok
+pp/tg = pp128=46.093 tg16=3.1240  bg_share=1.063
+      ^ 23:03:37 [19/45] r3_sx_DT_s1_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=72.120 tg16=7.6903
+      ^ 23:04:01 [20/45] r3_eevdf_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=55.509 tg16=3.8441  bg_share=1.045
+      ^ 23:04:31 [21/45] r3_sx_DT_s1_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=73.052 tg16=7.4423
+      ^ 23:04:55 [22/45] r3_sx_DT_s1_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=49.488 tg16=2.0130  bg_share=1.035
+      ^ 23:05:30 [23/45] r3_sx_none_s1_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=64.538
+      ^ 23:07:14 [24/45] r3_sx_DT_s1_noomp_t8_n2_v rc=0 sched=ok
+pp/tg = pp128=30.182 tg16=0.4434  bg_share=1.101
+      ^ 23:08:21 [25/45] r3_eevdf_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=34.866 tg16=2.7381  bg_share=1.057
+      ^ 23:08:57 [26/45] r3_sx_DT_s1_noomp_t8_n8_c rc=0 sched=ok
+pp/tg = pp128=41.237 tg16=1.1112  bg_share=1.115
+      ^ 23:09:39 [27/45] r3_eevdf_s1_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=34.721 tg16=2.7246  bg_share=1.060
+      ^ 23:10:14 [28/45] r4_sx_DT_s1_noomp_t8_n8_c rc=0 sched=ok
+pp/tg = pp128=46.238 tg16=3.1208  bg_share=1.063
+      ^ 23:10:47 [29/45] r4_sx_DT_s1_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=55.305 tg16=3.9156  bg_share=1.041
+      ^ 23:11:17 [30/45] r4_sx_DT_s1_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=71.578 tg16=7.4776
+      ^ 23:11:42 [31/45] r4_sx_DT_s1_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=48.318 tg16=2.0555  bg_share=1.036
+      ^ 23:12:17 [32/45] r4_sx_none_s1_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=41.568 tg16=1.0983  bg_share=1.114
+      ^ 23:12:59 [33/45] r4_eevdf_s1_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=72.788 tg16=7.6105
+      ^ 23:13:22 [34/45] r4_eevdf_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=30.600 tg16=0.9866  bg_share=1.016
+      ^ 23:14:09 [35/45] r4_eevdf_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=64.422
+      ^ 23:15:53 [36/45] r4_sx_DT_s1_noomp_t8_n2_v rc=0 sched=ok
+pp/tg = pp128=64.686
+      ^ 23:17:37 [37/45] r5_sx_DT_s1_noomp_t8_n2_v rc=0 sched=ok
+pp/tg = pp128=46.215 tg16=3.1299  bg_share=1.062
+      ^ 23:18:09 [38/45] r5_sx_DT_s1_noomp_t8_n4_c rc=0 sched=ok
+pp/tg = pp128=55.470 tg16=3.8574  bg_share=1.043
+      ^ 23:18:40 [39/45] r5_sx_DT_s1_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=72.891 tg16=7.4801
+      ^ 23:19:04 [40/45] r5_sx_DT_s1_noomp_t8_n0_c rc=0 sched=ok
+pp/tg = pp128=49.885 tg16=2.0084  bg_share=1.035
+      ^ 23:19:39 [41/45] r5_sx_none_s1_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=30.548 tg16=0.4435  bg_share=1.100
+      ^ 23:20:46 [42/45] r5_eevdf_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=34.890 tg16=2.7214  bg_share=1.052
+      ^ 23:21:22 [43/45] r5_sx_DT_s1_noomp_t8_n8_c rc=0 sched=ok
+pp/tg = pp128=41.338 tg16=1.0931  bg_share=1.100
+      ^ 23:22:04 [44/45] r5_eevdf_s1_noomp_t8_n2_c rc=0 sched=ok
+pp/tg = pp128=72.547 tg16=7.6653
+      ^ 23:22:27 [45/45] r5_eevdf_noomp_t8_n0_c rc=0 sched=ok
+
+===== all runs done Sun Nov 29 23:22:42 UTC 2026 =====
+runs: 85 rows, 85 usable, 0 not usable
+
+T1 all results (tok/s; bg = background CPU share of its fair share, constant cells only)
+config           cell             test     n     mean      sd   median      min      max     bg  boosts/yields/kicks/lagdenied per run
+sx_DT_s1         noomp:8:0:c      pp128    5    72.49    0.64    72.86    71.58    73.05      -  64/59/0/4
+sx_DT_s1         noomp:8:0:c      tg16     5     7.47    0.02     7.48     7.44     7.48      -  64/59/0/4
+sx_DT_s1         noomp:8:2:c      pp128    5    55.33    0.19    55.31    55.04    55.51   1.04  21161/19655/0/20
+sx_DT_s1         noomp:8:2:c      tg16     5     3.87    0.03     3.86     3.84     3.92   1.04  21161/19655/0/20
+sx_DT_s1         noomp:8:2:v      pp128    5    64.64    0.23    64.55    64.42    65.01      -  29153/24570/0/48
+sx_DT_s1         noomp:8:4:c      pp128    5    46.14    0.08    46.10    46.05    46.24   1.06  28910/24677/0/38
+sx_DT_s1         noomp:8:4:c      tg16     5     3.11    0.02     3.12     3.09     3.13   1.06  28910/24677/0/38
+sx_DT_s1         noomp:8:8:c      pp128    5    34.78    0.12    34.81    34.61    34.89   1.06  32033/25247/0/0
+sx_DT_s1         noomp:8:8:c      tg16     5     2.73    0.01     2.73     2.72     2.76   1.06  32033/25247/0/0
+eevdf            noomp:8:0:c      pp128    5    72.69    0.47    72.59    72.12    73.41      -  
+eevdf            noomp:8:0:c      tg16     5     7.65    0.04     7.67     7.61     7.69      -  
+eevdf            noomp:8:2:c      pp128    5    30.38    0.35    30.55    29.88    30.71   1.08  
+eevdf            noomp:8:2:c      tg16     5     0.55    0.24     0.44     0.44     0.99   1.08  
+sx_none_s1       noomp:8:2:c      pp128    5    49.29    0.58    49.44    48.32    49.89   1.04  0/0/0/0
+sx_none_s1       noomp:8:2:c      tg16     5     2.04    0.03     2.04     2.01     2.07   1.04  0/0/0/0
+eevdf_s1         noomp:8:2:c      pp128    5    41.30    0.23    41.34    40.94    41.57   1.11  
+eevdf_s1         noomp:8:2:c      tg16     5     1.10    0.01     1.10     1.09     1.11   1.11  
+
+T2 load sweep, noomp build: 8 threads + N constant hogs (mean +- 95% CI, and % of the fair-share cap EEVDF noomp idle x 8/(8+N))
+  pp128   (EEVDF noomp idle t8 = 72.69)
+  config                         N=0                 N=2                 N=4                 N=8
+  sx_DT_s1        72.49+-0.79 (100%)  55.33+-0.23 ( 95%)  46.14+-0.10 ( 95%)  34.78+-0.14 ( 96%)
+  eevdf           72.69+-0.59 (100%)  30.38+-0.43 ( 52%)                   .                   .
+  sx_none_s1                       .  49.29+-0.73 ( 85%)                   .                   .
+  eevdf_s1                         .  41.30+-0.29 ( 71%)                   .                   .
+  tg16   (EEVDF noomp idle t8 = 7.65)
+  config                         N=0                 N=2                 N=4                 N=8
+  sx_DT_s1         7.47+-0.02 ( 98%)   3.87+-0.04 ( 63%)   3.11+-0.02 ( 61%)   2.73+-0.02 ( 71%)
+  eevdf            7.65+-0.05 (100%)   0.55+-0.30 (  9%)                   .                   .
+  sx_none_s1                       .   2.04+-0.03 ( 33%)                   .                   .
+  eevdf_s1                         .   1.10+-0.01 ( 18%)                   .                   .
+  background share (1.00 = the hogs got exactly their fair share; from the pp128+tg16 run)
+  config                         N=2                 N=4                 N=8
+  sx_DT_s1                      1.04                1.06                1.06
+  eevdf                         1.08                   .                   .
+  sx_none_s1                    1.04                   .                   .
+  eevdf_s1                      1.11                   .                   .
+
+T3 idle cost: t8 alone against EEVDF (mean, and median in case one run was disturbed)
+  sx_DT_s1         pp128  mean   72.49 ( -0.3%)   median   72.86 ( +0.4%)   n=5
+  eevdf            pp128  mean   72.69 ( +0.0%)   median   72.59 ( +0.0%)   n=5
+  sx_DT_s1         tg16   mean    7.47 ( -2.3%)   median    7.48 ( -2.4%)   n=5
+  eevdf            tg16   mean    7.65 ( +0.0%)   median    7.67 ( +0.0%)   n=5
+
+T4 dynamic load: N hogs 5 s on / 5 s off (throughput = 128 tokens / mean batch time)
+  N=2
+    (no per-phase best: needs eevdf rows for noomp:8:0:c, a noomp:T:2:c and a noomp:T:2:v)
+    sx_DT_s1       t8    63.84 +- 0.33
+
+T5 no oversubscription: 4 threads + 4 constant hogs, against EEVDF
+results: /home/optimumpride/runs/skewon-20261129-2236/results.csv
+summary: /home/optimumpride/runs/skewon-20261129-2236/summary.txt

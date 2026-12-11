@@ -1,0 +1,110 @@
+runs: 260 rows, 260 usable, 0 not usable
+
+T1 all results (tok/s; bg = background CPU share of its fair share, constant cells only)
+config           cell             test     n     mean      sd   median      min      max     bg  boosts/yields/kicks/lagdenied per run
+sx_none_s1       noomp:8:0:c      pp128    5   163.07    4.23   164.59   155.64   165.75      -  0/0/0/0
+sx_none_s1       noomp:8:0:c      tg16     5    15.32    0.10    15.35    15.15    15.42      -  0/0/0/0
+sx_none_s1       noomp:8:2:c      pp128    5    86.86    1.49    87.20    84.43    88.40   1.00  0/0/0/0
+sx_none_s1       noomp:8:2:c      tg16     5     2.01    0.04     2.02     1.95     2.06   1.00  0/0/0/0
+sx_none_s1       noomp:8:2:v      pp128    5   135.09    0.56   134.97   134.36   135.71      -  0/0/0/0
+sx_none_s1       noomp:8:4:c      pp128    5    69.90    1.06    69.98    68.21    71.06   1.04  0/0/0/0
+sx_none_s1       noomp:8:4:c      tg16     5     1.27    0.02     1.28     1.25     1.29   1.04  0/0/0/0
+sx_none_s1       noomp:8:8:c      pp128    5    49.03    0.55    48.71    48.60    49.84   1.04  0/0/0/0
+sx_none_s1       noomp:8:8:c      tg16     5     0.75    0.00     0.75     0.74     0.75   1.04  0/0/0/0
+cosmos           noomp:8:0:c      pp128    5   166.09    0.57   165.86   165.52   167.00      -  
+cosmos           noomp:8:0:c      tg16     5    16.06    0.03    16.05    16.03    16.09      -  
+cosmos           noomp:8:2:c      pp128    5    88.13    0.78    88.17    87.20    89.23   1.05  
+cosmos           noomp:8:2:c      tg16     5     1.66    0.03     1.65     1.62     1.70   1.05  
+cosmos           noomp:8:2:v      pp128    5   136.05    0.52   136.16   135.19   136.55      -  
+cosmos           noomp:8:4:c      pp128    5    70.76    0.59    70.97    69.78    71.34   1.12  
+cosmos           noomp:8:4:c      tg16     5     1.27    0.03     1.29     1.23     1.29   1.12  
+cosmos           noomp:8:8:c      pp128    5    49.07    0.39    49.04    48.62    49.69   1.14  
+cosmos           noomp:8:8:c      tg16     5     1.05    0.04     1.05     1.01     1.11   1.14  
+eevdf_s075       noomp:8:0:c      pp128    5   166.07    0.35   165.89   165.70   166.50      -  
+eevdf_s075       noomp:8:0:c      tg16     5    16.00    0.12    16.08    15.84    16.10      -  
+eevdf_s075       noomp:8:2:c      pp128    5    82.09    1.10    81.81    80.83    83.72   1.13  
+eevdf_s075       noomp:8:2:c      tg16     5     1.63    0.03     1.62     1.61     1.68   1.13  
+eevdf_s075       noomp:8:2:v      pp128    5   136.37    0.64   136.74   135.40   136.91      -  
+eevdf_s075       noomp:8:4:c      pp128    5    66.14    2.51    67.41    62.60    68.51   1.20  
+eevdf_s075       noomp:8:4:c      tg16     5     1.43    0.06     1.39     1.38     1.52   1.20  
+eevdf_s075       noomp:8:8:c      pp128    5    55.54    0.45    55.82    55.03    55.90   1.08  
+eevdf_s075       noomp:8:8:c      tg16     5     1.21    0.14     1.26     1.05     1.36   1.08  
+sx_DT_s1         noomp:4:4:c      pp128    5    87.84    0.32    87.65    87.57    88.24   1.00  12/6/0/4
+sx_DT_s1         noomp:4:4:c      tg16     5    16.21    0.05    16.22    16.13    16.26   1.00  12/6/0/4
+sx_DT_s1         noomp:8:0:c      pp128    5   165.18    0.41   165.05   164.74   165.78      -  34/37/0/4
+sx_DT_s1         noomp:8:0:c      tg16     5    15.29    0.07    15.31    15.17    15.35      -  34/37/0/4
+sx_DT_s1         noomp:8:2:c      pp128    5   104.59    0.57   104.51   103.78   105.34   1.01  16828/19612/0/2
+sx_DT_s1         noomp:8:2:c      tg16     5     3.71    0.07     3.70     3.64     3.81   1.01  16828/19612/0/2
+sx_DT_s1         noomp:8:2:v      pp128    5   141.14    0.52   140.90   140.87   142.06      -  29384/32091/0/60
+sx_DT_s1         noomp:8:4:c      pp128    5    86.99    0.29    86.89    86.67    87.39   1.05  31853/28358/0/0
+sx_DT_s1         noomp:8:4:c      tg16     5     2.57    0.03     2.57     2.54     2.60   1.05  31853/28358/0/0
+sx_DT_s1         noomp:8:8:c      pp128    5    66.22    0.45    66.08    65.67    66.75   1.01  35716/28866/0/0
+sx_DT_s1         noomp:8:8:c      tg16     5     2.39    0.03     2.40     2.35     2.43   1.01  35716/28866/0/0
+eevdf            noomp:4:4:c      pp128    5    88.15    0.85    88.17    86.97    89.35   1.00  
+eevdf            noomp:4:4:c      tg16     5    16.76    0.15    16.83    16.50    16.86   1.00  
+eevdf            noomp:6:2:c      pp128    5   128.88    2.01   128.93   125.80   131.21   1.00  
+eevdf            noomp:6:2:c      tg16     5    16.45    0.09    16.46    16.31    16.56   1.00  
+eevdf            noomp:6:2:v      pp128    5   131.26    0.41   131.40   130.60   131.70      -  
+eevdf            noomp:8:0:c      pp128    5   166.25    0.54   166.04   165.82   167.12      -  
+eevdf            noomp:8:0:c      tg16     5    16.03    0.10    16.08    15.86    16.09      -  
+eevdf            noomp:8:2:c      pp128    5    48.57    1.00    48.96    46.89    49.36   1.10  
+eevdf            noomp:8:2:c      tg16     5     0.50    0.01     0.50     0.50     0.53   1.10  
+eevdf            noomp:8:2:v      pp128    5   135.89    0.40   135.88   135.35   136.39      -  
+eevdf            noomp:8:4:c      pp128    5    42.44    0.85    42.11    41.54    43.41   1.15  
+eevdf            noomp:8:4:c      tg16     5     0.50    0.00     0.50     0.49     0.50   1.15  
+eevdf            noomp:8:8:c      pp128    5    38.30    0.36    38.28    37.84    38.81   1.05  
+eevdf            noomp:8:8:c      tg16     5     0.63    0.09     0.68     0.48     0.69   1.05  
+
+T2 load sweep, noomp build: 8 threads + N constant hogs (mean +- 95% CI, and % of the fair-share cap EEVDF noomp idle x 8/(8+N))
+  pp128   (EEVDF noomp idle t8 = 166.25)
+  config                         N=0                 N=2                 N=4                 N=8
+  sx_none_s1     163.07+-5.26 ( 98%)  86.86+-1.85 ( 65%)  69.90+-1.31 ( 63%)  49.03+-0.68 ( 59%)
+  cosmos         166.09+-0.71 (100%)  88.13+-0.97 ( 66%)  70.76+-0.74 ( 64%)  49.07+-0.49 ( 59%)
+  eevdf_s075     166.07+-0.44 (100%)  82.09+-1.37 ( 62%)  66.14+-3.12 ( 60%)  55.54+-0.56 ( 67%)
+  sx_DT_s1       165.18+-0.50 ( 99%) 104.59+-0.71 ( 79%)  86.99+-0.36 ( 78%)  66.22+-0.56 ( 80%)
+  eevdf          166.25+-0.67 (100%)  48.57+-1.24 ( 37%)  42.44+-1.06 ( 38%)  38.30+-0.44 ( 46%)
+  tg16   (EEVDF noomp idle t8 = 16.03)
+  config                         N=0                 N=2                 N=4                 N=8
+  sx_none_s1      15.32+-0.13 ( 96%)   2.01+-0.05 ( 16%)   1.27+-0.02 ( 12%)   0.75+-0.00 (  9%)
+  cosmos          16.06+-0.04 (100%)   1.66+-0.04 ( 13%)   1.27+-0.03 ( 12%)   1.05+-0.05 ( 13%)
+  eevdf_s075      16.00+-0.15 (100%)   1.63+-0.04 ( 13%)   1.43+-0.08 ( 13%)   1.21+-0.18 ( 15%)
+  sx_DT_s1        15.29+-0.09 ( 95%)   3.71+-0.08 ( 29%)   2.57+-0.03 ( 24%)   2.39+-0.04 ( 30%)
+  eevdf           16.03+-0.12 (100%)   0.50+-0.02 (  4%)   0.50+-0.00 (  5%)   0.63+-0.11 (  8%)
+  background share (1.00 = the hogs got exactly their fair share; from the pp128+tg16 run)
+  config                         N=2                 N=4                 N=8
+  sx_none_s1                    1.00                1.04                1.04
+  cosmos                        1.05                1.12                1.14
+  eevdf_s075                    1.13                1.20                1.08
+  sx_DT_s1                      1.01                1.05                1.01
+  eevdf                         1.10                1.15                1.05
+
+T3 idle cost: t8 alone against EEVDF (mean, and median in case one run was disturbed)
+  sx_none_s1       pp128  mean  163.07 ( -1.9%)   median  164.59 ( -0.9%)   n=5
+  cosmos           pp128  mean  166.09 ( -0.1%)   median  165.86 ( -0.1%)   n=5
+  eevdf_s075       pp128  mean  166.07 ( -0.1%)   median  165.89 ( -0.1%)   n=5
+  sx_DT_s1         pp128  mean  165.18 ( -0.6%)   median  165.05 ( -0.6%)   n=5
+  eevdf            pp128  mean  166.25 ( +0.0%)   median  166.04 ( +0.0%)   n=5
+  sx_none_s1       tg16   mean   15.32 ( -4.4%)   median   15.35 ( -4.5%)   n=5
+  cosmos           tg16   mean   16.06 ( +0.1%)   median   16.05 ( -0.2%)   n=5
+  eevdf_s075       tg16   mean   16.00 ( -0.2%)   median   16.08 ( +0.0%)   n=5
+  sx_DT_s1         tg16   mean   15.29 ( -4.6%)   median   15.31 ( -4.8%)   n=5
+  eevdf            tg16   mean   16.03 ( +0.0%)   median   16.08 ( +0.0%)   n=5
+
+T4 dynamic load: N hogs 5 s on / 5 s off (throughput = 128 tokens / mean batch time)
+  N=2
+    EEVDF constant with 2 hogs: t8 48.57, t6 128.88
+    per-phase best (t8 when idle, t6 when loaded) = 0.5 x 166.25 + 0.5 x 128.88 = 147.57 tok/s
+    EEVDF fixed t8    115.39 +- 0.90  (21.8% below the per-phase best)
+    EEVDF fixed t6    131.23 +- 0.52  (11.1% below the per-phase best)
+    loss of the best fixed count (t6): 11.1% (95% CI 10.7 to 11.4)
+    G3 HOLDS -> keep the straggler policy (rule: loss >= 10%)
+    sx_none_s1     t8   124.91 +- 0.58  (84.6% of the per-phase best; -4.8% vs best fixed EEVDF)
+    cosmos         t8   126.09 +- 0.42  (85.4% of the per-phase best; -3.9% vs best fixed EEVDF)
+    eevdf_s075     t8   126.37 +- 1.01  (85.6% of the per-phase best; -3.7% vs best fixed EEVDF)
+    sx_DT_s1       t8   135.63 +- 0.58  (91.9% of the per-phase best; +3.4% vs best fixed EEVDF)
+
+T5 no oversubscription: 4 threads + 4 constant hogs, against EEVDF
+  sx_DT_s1         pp128    87.84 +- 0.39  (-0.4% vs EEVDF)
+  eevdf            pp128    88.15 +- 1.05  (+0.0% vs EEVDF)
+  sx_DT_s1         tg16     16.21 +- 0.06  (-3.3% vs EEVDF)
+  eevdf            tg16     16.76 +- 0.18  (+0.0% vs EEVDF)

@@ -1,0 +1,150 @@
+runs: 330 rows, 330 usable, 0 not usable
+
+T1 all results (tok/s; bg = background CPU share of its fair share, constant cells only)
+config           cell             test     n     mean      sd   median      min      max     bg  boosts/yields/kicks/lagdenied per run
+eevdf_omp_sp10k  omp:8:0:c        pp128    5    72.34    1.50    72.94    69.68    73.31      -  
+eevdf_omp_sp10k  omp:8:0:c        tg16     5     7.33    0.09     7.37     7.20     7.41      -  
+eevdf_omp_sp10k  omp:8:2:c        pp128    5    50.45    0.19    50.42    50.25    50.69   1.25  
+eevdf_omp_sp10k  omp:8:2:c        tg16     5     3.21    0.00     3.21     3.21     3.22   1.25  
+eevdf_omp_sp10k  omp:8:2:v        pp128    5    63.11    0.30    63.07    62.71    63.47      -  
+eevdf_omp_sp10k  omp:8:4:c        pp128    5    36.27    0.23    36.33    35.90    36.53   1.49  
+eevdf_omp_sp10k  omp:8:4:c        tg16     5     3.35    0.06     3.35     3.27     3.42   1.49  
+eevdf_omp_sp10k  omp:8:8:c        pp128    5    29.11    0.33    29.23    28.66    29.46   1.45  
+eevdf_omp_sp10k  omp:8:8:c        tg16     5     1.41    0.02     1.41     1.39     1.44   1.45  
+eevdf_omp_sp1k   omp:8:0:c        pp128    5    71.27    0.33    71.09    71.00    71.76      -  
+eevdf_omp_sp1k   omp:8:0:c        tg16     5     6.10    0.04     6.08     6.06     6.15      -  
+eevdf_omp_sp1k   omp:8:2:c        pp128    5    52.70    0.22    52.65    52.42    53.02   1.25  
+eevdf_omp_sp1k   omp:8:2:c        tg16     5     5.61    0.02     5.61     5.57     5.63   1.25  
+eevdf_omp_sp1k   omp:8:2:v        pp128    5    62.92    0.23    63.01    62.54    63.14      -  
+eevdf_omp_sp1k   omp:8:4:c        pp128    5    37.33    0.49    37.47    36.59    37.80   1.49  
+eevdf_omp_sp1k   omp:8:4:c        tg16     5     6.16    0.06     6.14     6.10     6.23   1.49  
+eevdf_omp_sp1k   omp:8:8:c        pp128    5    29.22    0.26    29.30    28.77    29.39   1.71  
+eevdf_omp_sp1k   omp:8:8:c        tg16     5     0.76    0.01     0.77     0.75     0.77   1.71  
+eevdf_omp_sp100k omp:8:0:c        pp128    5    72.74    0.41    72.90    72.02    73.06      -  
+eevdf_omp_sp100k omp:8:0:c        tg16     5     7.47    0.03     7.48     7.42     7.49      -  
+eevdf_omp_sp100k omp:8:2:c        pp128    5    33.87    0.19    33.89    33.64    34.12   1.24  
+eevdf_omp_sp100k omp:8:2:c        tg16     5     0.62    0.00     0.62     0.62     0.62   1.24  
+eevdf_omp_sp100k omp:8:2:v        pp128    5    58.06    0.38    58.16    57.54    58.46      -  
+eevdf_omp_sp100k omp:8:4:c        pp128    5    26.45    0.11    26.43    26.33    26.60   1.48  
+eevdf_omp_sp100k omp:8:4:c        tg16     5     0.58    0.00     0.58     0.58     0.58   1.48  
+eevdf_omp_sp100k omp:8:8:c        pp128    5    25.71    0.51    25.51    25.23    26.30   1.13  
+eevdf_omp_sp100k omp:8:8:c        tg16     5     0.83    0.06     0.85     0.73     0.90   1.13  
+sx_DT_s1_omp_sp10k omp:8:0:c        pp128    5    72.49    0.38    72.62    71.85    72.77      -  49/33/0/1
+sx_DT_s1_omp_sp10k omp:8:0:c        tg16     5     7.28    0.02     7.29     7.25     7.30      -  49/33/0/1
+sx_DT_s1_omp_sp10k omp:8:2:c        pp128    5    54.53    0.20    54.57    54.20    54.73   1.13  28875/14380/0/0
+sx_DT_s1_omp_sp10k omp:8:2:c        tg16     5     3.80    0.02     3.81     3.78     3.82   1.13  28875/14380/0/0
+sx_DT_s1_omp_sp10k omp:8:2:v        pp128    5    64.34    0.06    64.32    64.28    64.41      -  31005/13938/0/3
+sx_DT_s1_omp_sp10k omp:8:4:c        pp128    5    47.33    0.16    47.32    47.12    47.51   1.21  53926/16442/0/0
+sx_DT_s1_omp_sp10k omp:8:4:c        tg16     5     3.68    0.02     3.69     3.66     3.69   1.21  53926/16442/0/0
+sx_DT_s1_omp_sp10k omp:8:8:c        pp128    5    36.19    0.05    36.20    36.10    36.23   1.16  62026/17324/0/0
+sx_DT_s1_omp_sp10k omp:8:8:c        tg16     5     3.27    0.01     3.27     3.25     3.29   1.16  62026/17324/0/0
+eevdf_s03        noomp:8:0:c      pp128    5    72.79    0.48    73.01    72.09    73.27      -  
+eevdf_s03        noomp:8:0:c      tg16     5     7.46    0.04     7.49     7.42     7.50      -  
+eevdf_s03        noomp:8:2:c      pp128    5    44.11    0.72    43.79    43.57    45.32   1.10  
+eevdf_s03        noomp:8:2:c      tg16     5     1.53    0.04     1.52     1.50     1.60   1.10  
+eevdf_s03        noomp:8:2:v      pp128    5    61.65    0.20    61.68    61.34    61.88      -  
+eevdf_s03        noomp:8:4:c      pp128    5    36.13    3.36    33.88    33.64    40.90   1.18  
+eevdf_s03        noomp:8:4:c      tg16     5     1.22    0.05     1.19     1.19     1.30   1.18  
+eevdf_s03        noomp:8:8:c      pp128    5    30.17    0.22    30.14    29.93    30.46   1.09  
+eevdf_s03        noomp:8:8:c      tg16     5     1.07    0.16     0.96     0.94     1.28   1.09  
+eevdf            noomp:8:0:c      pp128    5    72.91    0.67    72.99    71.84    73.64      -  
+eevdf            noomp:8:0:c      tg16     5     7.47    0.03     7.48     7.43     7.49      -  
+eevdf            noomp:8:2:c      pp128    5    31.04    2.32    30.19    29.71    35.17   1.07  
+eevdf            noomp:8:2:c      tg16     5     0.57    0.17     0.44     0.44     0.80   1.07  
+eevdf_omp_pas    omp:8:0:c        pp128    5    70.57    0.48    70.79    69.83    71.00      -  
+eevdf_omp_pas    omp:8:0:c        tg16     5     5.32    0.01     5.32     5.30     5.33      -  
+eevdf_omp_pas    omp:8:2:c        pp128    5    52.68    0.22    52.65    52.43    53.02   1.25  
+eevdf_omp_pas    omp:8:2:c        tg16     5     5.53    0.01     5.53     5.51     5.55   1.25  
+eevdf_omp_pas    omp:8:2:v        pp128    5    62.72    0.13    62.76    62.51    62.84      -  
+eevdf_omp        omp:8:0:c        pp128    5    72.83    0.33    72.83    72.33    73.19      -  
+eevdf_omp        omp:8:0:c        tg16     5     7.47    0.03     7.48     7.42     7.48      -  
+eevdf_omp        omp:8:2:c        pp128    5    30.20    0.34    30.18    29.78    30.71   1.12  
+eevdf_omp        omp:8:2:c        tg16     5     0.44    0.00     0.44     0.44     0.44   1.12  
+eevdf_omp        omp:8:2:v        pp128    5    56.71    0.10    56.70    56.61    56.84      -  
+sx_DT_s1_omp     omp:8:0:c        pp128    5    71.62    0.81    71.73    70.28    72.50      -  59/68/0/3
+sx_DT_s1_omp     omp:8:0:c        tg16     5     7.26    0.05     7.29     7.20     7.30      -  59/68/0/3
+sx_DT_s1_omp     omp:8:2:c        pp128    5    51.48    0.45    51.61    50.75    51.97   1.03  21117/23922/0/0
+sx_DT_s1_omp     omp:8:2:c        tg16     5     2.71    0.07     2.72     2.63     2.81   1.03  21117/23922/0/0
+sx_DT_s1_omp     omp:8:2:v        pp128    5    63.42    0.17    63.47    63.13    63.55      -  28296/27357/0/53
+eevdf_s075       noomp:8:2:c      pp128    5    42.77    0.44    42.66    42.40    43.54   1.12  
+eevdf_s075       noomp:8:2:c      tg16     5     1.25    0.01     1.25     1.24     1.26   1.12  
+
+T2 load sweep, noomp build: 8 threads + N constant hogs (mean +- 95% CI, and % of the fair-share cap EEVDF noomp idle x 8/(8+N))
+  pp128   (EEVDF noomp idle t8 = 72.91)
+  config                         N=0                 N=2                 N=4                 N=8
+  eevdf_s03       72.79+-0.60 (100%)  44.11+-0.90 ( 76%)  36.13+-4.18 ( 74%)  30.17+-0.28 ( 83%)
+  eevdf           72.91+-0.83 (100%)  31.04+-2.88 ( 53%)                   .                   .
+  eevdf_s075                       .  42.77+-0.55 ( 73%)                   .                   .
+  tg16   (EEVDF noomp idle t8 = 7.47)
+  config                         N=0                 N=2                 N=4                 N=8
+  eevdf_s03        7.46+-0.05 (100%)   1.53+-0.05 ( 26%)   1.22+-0.06 ( 25%)   1.07+-0.20 ( 29%)
+  eevdf            7.47+-0.03 (100%)   0.57+-0.21 (  9%)                   .                   .
+  eevdf_s075                       .   1.25+-0.01 ( 21%)                   .                   .
+  background share (1.00 = the hogs got exactly their fair share; from the pp128+tg16 run)
+  config                         N=2                 N=4                 N=8
+  eevdf_s03                     1.10                1.18                1.09
+  eevdf                         1.07                   .                   .
+  eevdf_s075                    1.12                   .                   .
+
+T2b load sweep, omp build: 8 threads + N constant hogs (mean +- 95% CI, and % of the fair-share cap EEVDF noomp idle x 8/(8+N))
+  pp128   (EEVDF noomp idle t8 = 72.91)
+  config                         N=0                 N=2                 N=4                 N=8
+  eevdf_omp_sp10k  72.34+-1.86 ( 99%)  50.45+-0.23 ( 86%)  36.27+-0.29 ( 75%)  29.11+-0.40 ( 80%)
+  eevdf_omp_sp1k  71.27+-0.41 ( 98%)  52.70+-0.27 ( 90%)  37.33+-0.61 ( 77%)  29.22+-0.32 ( 80%)
+  eevdf_omp_sp100k  72.74+-0.51 (100%)  33.87+-0.24 ( 58%)  26.45+-0.14 ( 54%)  25.71+-0.64 ( 71%)
+  sx_DT_s1_omp_sp10k  72.49+-0.48 ( 99%)  54.53+-0.25 ( 93%)  47.33+-0.19 ( 97%)  36.19+-0.07 ( 99%)
+  eevdf_omp_pas   70.57+-0.60 ( 97%)  52.68+-0.27 ( 90%)                   .                   .
+  eevdf_omp       72.83+-0.41 (100%)  30.20+-0.42 ( 52%)                   .                   .
+  sx_DT_s1_omp    71.62+-1.01 ( 98%)  51.48+-0.56 ( 88%)                   .                   .
+  tg16   (EEVDF noomp idle t8 = 7.47)
+  config                         N=0                 N=2                 N=4                 N=8
+  eevdf_omp_sp10k   7.33+-0.11 ( 98%)   3.21+-0.00 ( 54%)   3.35+-0.07 ( 67%)   1.41+-0.02 ( 38%)
+  eevdf_omp_sp1k   6.10+-0.05 ( 82%)   5.61+-0.03 ( 94%)   6.16+-0.07 (124%)   0.76+-0.01 ( 20%)
+  eevdf_omp_sp100k   7.47+-0.03 (100%)   0.62+-0.00 ( 10%)   0.58+-0.00 ( 12%)   0.83+-0.08 ( 22%)
+  sx_DT_s1_omp_sp10k   7.28+-0.03 ( 97%)   3.80+-0.02 ( 64%)   3.68+-0.02 ( 74%)   3.27+-0.02 ( 88%)
+  eevdf_omp_pas    5.32+-0.01 ( 71%)   5.53+-0.02 ( 93%)                   .                   .
+  eevdf_omp        7.47+-0.03 (100%)   0.44+-0.00 (  7%)                   .                   .
+  sx_DT_s1_omp     7.26+-0.06 ( 97%)   2.71+-0.08 ( 45%)                   .                   .
+  background share (1.00 = the hogs got exactly their fair share; from the pp128+tg16 run)
+  config                         N=2                 N=4                 N=8
+  eevdf_omp_sp10k                1.25                1.49                1.45
+  eevdf_omp_sp1k                1.25                1.49                1.71
+  eevdf_omp_sp100k                1.24                1.48                1.13
+  sx_DT_s1_omp_sp10k                1.13                1.21                1.16
+  eevdf_omp_pas                 1.25                   .                   .
+  eevdf_omp                     1.12                   .                   .
+  sx_DT_s1_omp                  1.03                   .                   .
+
+T3 idle cost: t8 alone against EEVDF (mean, and median in case one run was disturbed)
+  eevdf_s03        pp128  mean   72.79 ( -0.2%)   median   73.01 ( +0.0%)   n=5
+  eevdf            pp128  mean   72.91 ( +0.0%)   median   72.99 ( +0.0%)   n=5
+  eevdf_omp_sp10k [omp] pp128  mean   72.34 ( -0.8%)   median   72.94 ( -0.1%)   n=5
+  eevdf_omp_sp1k [omp] pp128  mean   71.27 ( -2.2%)   median   71.09 ( -2.6%)   n=5
+  eevdf_omp_sp100k [omp] pp128  mean   72.74 ( -0.2%)   median   72.90 ( -0.1%)   n=5
+  sx_DT_s1_omp_sp10k [omp] pp128  mean   72.49 ( -0.6%)   median   72.62 ( -0.5%)   n=5
+  eevdf_omp_pas [omp] pp128  mean   70.57 ( -3.2%)   median   70.79 ( -3.0%)   n=5
+  eevdf_omp [omp]  pp128  mean   72.83 ( -0.1%)   median   72.83 ( -0.2%)   n=5
+  sx_DT_s1_omp [omp] pp128  mean   71.62 ( -1.8%)   median   71.73 ( -1.7%)   n=5
+  eevdf_s03        tg16   mean    7.46 ( -0.1%)   median    7.49 ( +0.0%)   n=5
+  eevdf            tg16   mean    7.47 ( +0.0%)   median    7.48 ( +0.0%)   n=5
+  eevdf_omp_sp10k [omp] tg16   mean    7.33 ( -2.0%)   median    7.37 ( -1.5%)   n=5
+  eevdf_omp_sp1k [omp] tg16   mean    6.10 (-18.4%)   median    6.08 (-18.8%)   n=5
+  eevdf_omp_sp100k [omp] tg16   mean    7.47 ( -0.1%)   median    7.48 ( -0.1%)   n=5
+  sx_DT_s1_omp_sp10k [omp] tg16   mean    7.28 ( -2.6%)   median    7.29 ( -2.6%)   n=5
+  eevdf_omp_pas [omp] tg16   mean    5.32 (-28.9%)   median    5.32 (-29.0%)   n=5
+  eevdf_omp [omp]  tg16   mean    7.47 ( -0.1%)   median    7.48 ( -0.1%)   n=5
+  sx_DT_s1_omp [omp] tg16   mean    7.26 ( -2.9%)   median    7.29 ( -2.7%)   n=5
+
+T4 dynamic load: N hogs 5 s on / 5 s off (throughput = 128 tokens / mean batch time)
+  N=2
+    (no per-phase best: needs eevdf rows for noomp:8:0:c, a noomp:T:2:c and a noomp:T:2:v)
+    eevdf_s03      t8    59.48 +- 0.28
+    eevdf_omp_sp10k [omp] t8    61.65 +- 0.30
+    eevdf_omp_sp1k [omp] t8    61.89 +- 0.26
+    eevdf_omp_sp100k [omp] t8    53.44 +- 0.44
+    sx_DT_s1_omp_sp10k [omp] t8    63.29 +- 0.09
+    eevdf_omp_pas [omp] t8    61.72 +- 0.14
+    eevdf_omp [omp] t8    51.49 +- 0.08
+    sx_DT_s1_omp [omp] t8    62.17 +- 0.20
+
+T5 no oversubscription: 4 threads + 4 constant hogs, against EEVDF
