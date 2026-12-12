@@ -6,9 +6,6 @@ scheduler for Linux 7.3. It follows the barriers of llama.cpp's thread pool thro
 barrier until that straggler runs again. scx_straggler dispatches a queued straggler first (D) and
 ends the time slice of a thread that spins while a straggler of its pool waits for a CPU (T).
 
-- Report: [`report/report.pdf`](report/report.pdf)
-- Demo video: ZOOM_LINK_HERE
-
 ## What is in this repository
 
 | Path | Contents |
